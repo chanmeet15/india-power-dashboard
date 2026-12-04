@@ -1,8 +1,8 @@
 {
- "scraped_at": "2026-12-04T07:58:23.662495+05:30",
+ "scraped_at": "2026-12-04T15:42:33.044121+05:30",
  "is_snapshot": true,
  "snapshot_date": "2026-12-04",
- "snapshot_time": "07:58",
+ "snapshot_time": "15:42",
  "iex_dam": {
   "id": 724,
   "scraped_at": "2026-12-04T07:09:59.749207",
@@ -7197,32 +7197,36 @@
   ]
  },
  "_sources": {
-  "captured_at_ist": "2026-12-04T07:58:23.662495+05:30",
+  "captured_at_ist": "2026-12-04T15:42:33.044121+05:30",
   "fields": [
    {
     "field": "National demand & generation mix",
-    "source": "Vidyut PRAVAH all-India",
-    "url": "https://vidyutpravah.in/",
-    "status": "ok",
+    "source": "-",
+    "url": "-",
+    "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "NPP real-time chart API (behind CEA home page): ValueError: demandmet1chartdata returned no rows",
-     "NPP landing-page counters (daily totals): ValueError: no gen_* counters found on NPP home"
+     "NPP real-time chart API (behind CEA home page): ConnectionError: HTTPSConnectionPool(host='npp.gov.in', port=443): Max retries exceeded with url: /dashBoard/d",
+     "NPP landing-page counters (daily totals): ConnectionError: HTTPSConnectionPool(host='npp.gov.in', port=443): Max retries exceeded with url: / (Caused by",
+     "Vidyut PRAVAH all-India: ConnectionError: HTTPSConnectionPool(host='vidyutpravah.in', port=443): Max retries exceeded with url: / (Caus"
     ]
    },
    {
     "field": "All-India price & shortage",
-    "source": "Vidyut PRAVAH, Ministry of Power",
-    "url": "https://vidyutpravah.in/",
-    "status": "ok",
-    "tried": [],
-    "as_of": "07:15 - 07:30 dated 04 DEC 2026"
+    "source": "-",
+    "url": "-",
+    "status": "UNAVAILABLE - every source failed",
+    "tried": [
+     "Vidyut PRAVAH, Ministry of Power: ConnectionError: HTTPSConnectionPool(host='vidyutpravah.in', port=443): Max retries exceeded with url: / (Caus"
+    ]
    },
    {
     "field": "State-wise demand & shortage",
-    "source": "Vidyut PRAVAH, Ministry of Power",
-    "url": "https://vidyutpravah.in/state-data/<state>",
-    "status": "ok (21 states), 11 unavailable",
-    "tried": []
+    "source": "-",
+    "url": "-",
+    "status": "UNAVAILABLE - every source failed",
+    "tried": [
+     "Vidyut PRAVAH, Ministry of Power: ValueError: no state pages parsed"
+    ]
    },
    {
     "field": "Storage dispatch & trans-national exchange",
@@ -7230,7 +7234,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "MERIT India: skipped - step deadline reached"
+     "MERIT India: ConnectionError: HTTPSConnectionPool(host='meritindia.in', port=443): Max retries exceeded with url: /Dashboar"
     ]
    },
    {
@@ -7239,7 +7243,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "NPP landing counters (CEA): skipped - step deadline reached"
+     "NPP landing counters (CEA): ConnectionError: HTTPSConnectionPool(host='npp.gov.in', port=443): Max retries exceeded with url: / (Caused by"
     ]
    },
    {
@@ -7248,7 +7252,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "Indian Energy Exchange (IEX): skipped - step deadline reached"
+     "Indian Energy Exchange (IEX): ConnectionError: HTTPSConnectionPool(host='www.iexindia.com', port=443): Max retries exceeded with url: /marke"
     ]
    },
    {
@@ -7257,21 +7261,21 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "Indian Energy Exchange (IEX): skipped - step deadline reached"
+     "Indian Energy Exchange (IEX): ConnectionError: HTTPSConnectionPool(host='www.iexindia.com', port=443): Max retries exceeded with url: /marke"
     ]
    },
    {
     "field": "Grid frequency",
-    "source": "-",
+    "source": "Grid-India / NLDC Daily PSP report",
     "url": "https://webapi.grid-india.in/api/v1/file (DAILY_PSP_REPORT)",
-    "as_of": "-",
-    "status": "UNAVAILABLE - no live feed, and no PSP profile stored yet; shown blank",
+    "as_of": "2026-12-03 - published the morning after, so about a day behind live",
+    "status": "ok (96 blocks; latest 49.99 Hz at 23:45)",
     "tried": [
-     "grid-india.in (real-time)",
-     "report.grid-india.in",
-     "nldc.in",
-     "wrldc.in",
-     "meritindia.in"
+     "grid-india.in (real-time): no live feed",
+     "report.grid-india.in: no live feed",
+     "nldc.in: no live feed",
+     "wrldc.in: no live feed",
+     "meritindia.in: no live feed"
     ]
    }
   ]

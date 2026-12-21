@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+ "scraped_at": "2026-12-21T17:05:52.468337+05:30",
  "is_snapshot": true,
  "snapshot_date": "2026-12-21",
- "snapshot_time": "15:51",
+ "snapshot_time": "17:05",
  "iex_dam": {
   "status": "ok",
   "date": "21-12-2026",
-  "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+  "scraped_at": "2026-12-21T17:05:52.468337+05:30",
   "mcp": 6.68,
   "mcp_rs_mwh": 6676.21,
   "min_mcp": 2522.21,
@@ -788,12 +788,12 @@
  },
  "posoco": {
   "status": "ok",
-  "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+  "scraped_at": "2026-12-21T17:05:52.468337+05:30",
   "national": {
-   "demand_mw": 227950,
-   "generation_mw": 230008,
-   "deficit_mw": 0,
-   "surplus_mw": 3719.0,
+   "demand_mw": 225853,
+   "generation_mw": 221968,
+   "deficit_mw": 3885,
+   "surplus_mw": 0.0,
    "freq": null,
    "peak_today_mw": 250558,
    "min_today_mw": 158338
@@ -801,42 +801,42 @@
   "regional": [
    {
     "region": "Northern",
-    "demand_mw": 34819.0,
-    "generation_mw": 33955.0,
-    "shortage_mw": 864.0
+    "demand_mw": 32059.0,
+    "generation_mw": 31209.0,
+    "shortage_mw": 850.0
    },
    {
     "region": "Western",
-    "demand_mw": 44286.0,
-    "generation_mw": 44286.0,
+    "demand_mw": 49421.0,
+    "generation_mw": 49421.0,
     "shortage_mw": 0
    },
    {
     "region": "Southern",
-    "demand_mw": 33723.0,
-    "generation_mw": 33723.0,
+    "demand_mw": 51400.0,
+    "generation_mw": 51400.0,
     "shortage_mw": 0
    },
    {
     "region": "Eastern",
-    "demand_mw": 11393.0,
-    "generation_mw": 11393.0,
+    "demand_mw": 14245.0,
+    "generation_mw": 14245.0,
     "shortage_mw": 0
    },
    {
     "region": "North-Eastern",
-    "demand_mw": 1019.0,
-    "generation_mw": 1019.0,
+    "demand_mw": 938.0,
+    "generation_mw": 938.0,
     "shortage_mw": 0
    }
   ],
   "source": "NPP real-time chart API"
  },
  "_national": {
-  "demand_mw": 227950,
-  "generation_mw": 230008,
-  "deficit_mw": 0,
-  "surplus_mw": 3719.0,
+  "demand_mw": 225853,
+  "generation_mw": 221968,
+  "deficit_mw": 3885,
+  "surplus_mw": 0.0,
   "freq": null,
   "peak_today_mw": 250558,
   "min_today_mw": 158338
@@ -844,31 +844,31 @@
  "merit": {
   "status": "ok",
   "source": "NPP / CEA real-time",
-  "as_of": "2026-12-21T15:43:32+05:30",
+  "as_of": "2026-12-21T16:59:02+05:30",
   "generation_table": [
    {
     "source": "Thermal",
-    "generation_mw": 160588
-   },
-   {
-    "source": "Solar",
-    "generation_mw": 51322
+    "generation_mw": 170549
    },
    {
     "source": "Hydro",
-    "generation_mw": 5680
+    "generation_mw": 19689
+   },
+   {
+    "source": "Solar",
+    "generation_mw": 16184
    },
    {
     "source": "Nuclear",
-    "generation_mw": 5424
-   },
-   {
-    "source": "Wind",
-    "generation_mw": 4176
+    "generation_mw": 5721
    },
    {
     "source": "Gas",
-    "generation_mw": 2818
+    "generation_mw": 5584
+   },
+   {
+    "source": "Wind",
+    "generation_mw": 4241
    }
   ]
  },
@@ -1051,94 +1051,81 @@
  ],
  "_stateData": [
   {
-   "state": "Arunachal Pradesh",
-   "region": "North-Eastern",
-   "demand_mw": 158.0,
-   "met_mw": 158.0,
-   "demand_yesterday_mw": 150.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-   "date": "2026-12-21"
-  },
-  {
    "state": "Delhi",
    "region": "Northern",
-   "demand_mw": 3936.0,
-   "met_mw": 3936.0,
-   "demand_yesterday_mw": 3611.0,
+   "demand_mw": 3992.0,
+   "met_mw": 3992.0,
+   "demand_yesterday_mw": 3744.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Goa",
    "region": "Western",
-   "demand_mw": 590.0,
-   "met_mw": 590.0,
-   "demand_yesterday_mw": 492.0,
+   "demand_mw": 622.0,
+   "met_mw": 622.0,
+   "demand_yesterday_mw": 515.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Gujarat",
    "region": "Western",
-   "demand_mw": 25418.0,
-   "met_mw": 25418.0,
-   "demand_yesterday_mw": 23762.0,
+   "demand_mw": 21702.0,
+   "met_mw": 21702.0,
+   "demand_yesterday_mw": 20024.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Haryana",
    "region": "Northern",
-   "demand_mw": 8683.0,
-   "met_mw": 8683.0,
-   "demand_yesterday_mw": 6516.0,
+   "demand_mw": 7517.0,
+   "met_mw": 7517.0,
+   "demand_yesterday_mw": 5807.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 12.6,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-   "date": "2026-12-21"
-  },
-  {
-   "state": "Himachal Pradesh",
-   "region": "Northern",
-   "demand_mw": 1803.0,
-   "met_mw": 1803.0,
-   "demand_yesterday_mw": 1790.0,
-   "shortage_mw": 14.0,
-   "shortage_pct": 0.78,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Jammu & Kashmir",
    "region": "Northern",
-   "demand_mw": 2870.0,
-   "met_mw": 2870.0,
-   "demand_yesterday_mw": 2796.0,
+   "demand_mw": 2938.0,
+   "met_mw": 2938.0,
+   "demand_yesterday_mw": 2990.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 5.3,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
+   "date": "2026-12-21"
+  },
+  {
+   "state": "Jharkhand",
+   "region": "Eastern",
+   "demand_mw": 1913.0,
+   "met_mw": 1913.0,
+   "demand_yesterday_mw": 1907.0,
+   "shortage_mw": 0,
+   "shortage_pct": 0.0,
+   "energy_shortage_mu": 0.8,
+   "source": "Vidyut PRAVAH",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
@@ -1146,12 +1133,12 @@
    "region": "Southern",
    "demand_mw": 16067.0,
    "met_mw": 16067.0,
-   "demand_yesterday_mw": 14756.0,
+   "demand_yesterday_mw": 12728.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
@@ -1159,77 +1146,90 @@
    "region": "Southern",
    "demand_mw": 3613.0,
    "met_mw": 3613.0,
-   "demand_yesterday_mw": 2949.0,
+   "demand_yesterday_mw": 3395.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
-   "state": "Madhya Pradesh",
+   "state": "Maharashtra",
    "region": "Western",
-   "demand_mw": 18278.0,
-   "met_mw": 18278.0,
-   "demand_yesterday_mw": 17971.0,
+   "demand_mw": 27097.0,
+   "met_mw": 27097.0,
+   "demand_yesterday_mw": 25458.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
-   "energy_shortage_mu": 8.9,
+   "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Manipur",
    "region": "North-Eastern",
-   "demand_mw": 226.0,
-   "met_mw": 226.0,
-   "demand_yesterday_mw": 201.0,
+   "demand_mw": 189.0,
+   "met_mw": 189.0,
+   "demand_yesterday_mw": 280.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0.1,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Meghalaya",
    "region": "North-Eastern",
-   "demand_mw": 304.0,
-   "met_mw": 304.0,
-   "demand_yesterday_mw": 295.0,
+   "demand_mw": 339.0,
+   "met_mw": 339.0,
+   "demand_yesterday_mw": 330.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Mizoram",
    "region": "North-Eastern",
-   "demand_mw": 148.0,
-   "met_mw": 148.0,
-   "demand_yesterday_mw": 146.0,
+   "demand_mw": 172.0,
+   "met_mw": 172.0,
+   "demand_yesterday_mw": 168.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Odisha",
    "region": "Eastern",
-   "demand_mw": 4815.0,
-   "met_mw": 4815.0,
-   "demand_yesterday_mw": 5251.0,
+   "demand_mw": 4952.0,
+   "met_mw": 4952.0,
+   "demand_yesterday_mw": 5586.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 1.0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
+   "date": "2026-12-21"
+  },
+  {
+   "state": "Tamil Nadu",
+   "region": "Southern",
+   "demand_mw": 17646.0,
+   "met_mw": 17646.0,
+   "demand_yesterday_mw": 16304.0,
+   "shortage_mw": 0,
+   "shortage_pct": 0.0,
+   "energy_shortage_mu": 0,
+   "source": "Vidyut PRAVAH",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
@@ -1237,122 +1237,96 @@
    "region": "Southern",
    "demand_mw": 13675.0,
    "met_mw": 13675.0,
-   "demand_yesterday_mw": 13108.0,
+   "demand_yesterday_mw": 11010.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Tripura",
    "region": "North-Eastern",
-   "demand_mw": 183.0,
-   "met_mw": 183.0,
-   "demand_yesterday_mw": 147.0,
+   "demand_mw": 238.0,
+   "met_mw": 238.0,
+   "demand_yesterday_mw": 221.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Uttar Pradesh",
    "region": "Northern",
-   "demand_mw": 15567.0,
-   "met_mw": 15567.0,
-   "demand_yesterday_mw": 15089.0,
+   "demand_mw": 17612.0,
+   "met_mw": 17612.0,
+   "demand_yesterday_mw": 17500.0,
    "shortage_mw": 850.0,
-   "shortage_pct": 5.46,
+   "shortage_pct": 4.83,
    "energy_shortage_mu": 9.8,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-   "date": "2026-12-21"
-  },
-  {
-   "state": "Uttarakhand",
-   "region": "Northern",
-   "demand_mw": 1768.0,
-   "met_mw": 1768.0,
-   "demand_yesterday_mw": 1541.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0.1,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "West Bengal",
    "region": "Eastern",
-   "demand_mw": 6578.0,
-   "met_mw": 6578.0,
-   "demand_yesterday_mw": 5851.0,
+   "demand_mw": 7380.0,
+   "met_mw": 7380.0,
+   "demand_yesterday_mw": 6705.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-   "date": "2026-12-21"
-  },
-  {
-   "state": "Chandigarh",
-   "region": "Northern",
-   "demand_mw": 192.0,
-   "met_mw": 192.0,
-   "demand_yesterday_mw": 157.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   },
   {
    "state": "Puducherry",
    "region": "Southern",
-   "demand_mw": 368.0,
-   "met_mw": 368.0,
-   "demand_yesterday_mw": 325.0,
+   "demand_mw": 399.0,
+   "met_mw": 399.0,
+   "demand_yesterday_mw": 348.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
    "energy_shortage_mu": 0,
    "source": "Vidyut PRAVAH",
-   "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+   "scraped_at": "2026-12-21T17:05:52.468337+05:30",
    "date": "2026-12-21"
   }
  ],
  "_regionalData": [
   {
    "region": "Northern",
-   "demand_mw": 34819.0,
-   "generation_mw": 33955.0,
-   "shortage_mw": 864.0
+   "demand_mw": 32059.0,
+   "generation_mw": 31209.0,
+   "shortage_mw": 850.0
   },
   {
    "region": "Western",
-   "demand_mw": 44286.0,
-   "generation_mw": 44286.0,
+   "demand_mw": 49421.0,
+   "generation_mw": 49421.0,
    "shortage_mw": 0
   },
   {
    "region": "Southern",
-   "demand_mw": 33723.0,
-   "generation_mw": 33723.0,
+   "demand_mw": 51400.0,
+   "generation_mw": 51400.0,
    "shortage_mw": 0
   },
   {
    "region": "Eastern",
-   "demand_mw": 11393.0,
-   "generation_mw": 11393.0,
+   "demand_mw": 14245.0,
+   "generation_mw": 14245.0,
    "shortage_mw": 0
   },
   {
    "region": "North-Eastern",
-   "demand_mw": 1019.0,
-   "generation_mw": 1019.0,
+   "demand_mw": 938.0,
+   "generation_mw": 938.0,
    "shortage_mw": 0
   }
  ],
@@ -1630,8 +1604,24 @@
    "demand_mw": 227801
   },
   {
-   "time": "15:43",
-   "demand_mw": 227950
+   "time": "15:57",
+   "demand_mw": 227388
+  },
+  {
+   "time": "16:15",
+   "demand_mw": 223463
+  },
+  {
+   "time": "16:31",
+   "demand_mw": 224005
+  },
+  {
+   "time": "16:47",
+   "demand_mw": 224401
+  },
+  {
+   "time": "16:59",
+   "demand_mw": 225853
   }
  ],
  "_dbStats": {
@@ -6696,23 +6686,14 @@
  },
  "_curtailment": [],
  "_reCapacity": {
-  "total_re_mw": 239660.97454999998,
-  "large_hydro_mw": 52064.66,
-  "solar_mw": 164594.75455,
-  "wind_mw": 58136.88999999999,
-  "small_hydro_mw": 5181.76,
+  "total_re_mw": 256507.17,
+  "large_hydro_mw": 52314.66,
+  "solar_mw": null,
+  "wind_mw": null,
+  "small_hydro_mw": null,
   "as_of": "17-Dec-2026",
   "source": "NPP / CEA installed capacity",
-  "note": "RES excludes large hydro. Solar/wind split from the CEA Installed Capacity report, 2026-07.",
-  "biomass_mw": 10869.17,
-  "waste_to_energy_mw": 878.4,
-  "nuclear_mw": 8780.0,
-  "coal_mw": 224157.5,
-  "lignite_mw": 6620.0,
-  "gas_mw": 20122.419,
-  "diesel_mw": 589.204,
-  "split_source": "CEA monthly Installed Capacity report",
-  "split_month": "2026-07"
+  "note": "RES excludes large hydro. NPP does not publish the solar/wind split, so those are left blank."
  },
  "_storageData": {
   "status": "ok",
@@ -7772,7 +7753,11 @@
    "15:07",
    "15:23",
    "15:39",
-   "15:43"
+   "15:55",
+   "16:11",
+   "16:29",
+   "16:45",
+   "16:59"
   ],
   "series": {
    "Solar": [
@@ -7826,7 +7811,11 @@
     64845,
     59592,
     52796,
-    51322
+    46397,
+    39989,
+    30267,
+    21801,
+    16184
    ],
    "Wind": [
     5899,
@@ -7879,7 +7868,11 @@
     4232,
     4265,
     4192,
-    4176
+    4224,
+    4087,
+    4055,
+    4118,
+    4241
    ],
    "Hydro": [
     5443,
@@ -7932,7 +7925,11 @@
     4452,
     4612,
     5453,
-    5680
+    6340,
+    7047,
+    10582,
+    15858,
+    19689
    ],
    "Thermal": [
     144293,
@@ -7985,7 +7982,11 @@
     144540,
     152754,
     158783,
-    160588
+    163836,
+    163415,
+    167922,
+    169375,
+    170549
    ],
    "Nuclear": [
     5782,
@@ -8038,7 +8039,11 @@
     5455,
     5440,
     5438,
-    5424
+    5703,
+    5725,
+    5709,
+    5720,
+    5721
    ],
    "Gas": [
     1474,
@@ -8091,106 +8096,97 @@
     1942,
     2231,
     2737,
-    2818
+    3446,
+    3870,
+    4642,
+    5075,
+    5584
    ]
   },
   "source": "NPP real-time chart API",
-  "as_of": "2026-12-21T15:43:32+05:30"
+  "as_of": "2026-12-21T16:59:02+05:30"
  },
  "vidyut_pravah": {
   "status": "ok",
-  "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+  "scraped_at": "2026-12-21T17:05:52.468337+05:30",
   "source": "https://vidyutpravah.in/state-data/{slug}",
   "states": [
    {
-    "state": "Arunachal Pradesh",
-    "region": "North-Eastern",
-    "demand_mw": 158.0,
-    "met_mw": 158.0,
-    "demand_yesterday_mw": 150.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-    "date": "2026-12-21"
-   },
-   {
     "state": "Delhi",
     "region": "Northern",
-    "demand_mw": 3936.0,
-    "met_mw": 3936.0,
-    "demand_yesterday_mw": 3611.0,
+    "demand_mw": 3992.0,
+    "met_mw": 3992.0,
+    "demand_yesterday_mw": 3744.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Goa",
     "region": "Western",
-    "demand_mw": 590.0,
-    "met_mw": 590.0,
-    "demand_yesterday_mw": 492.0,
+    "demand_mw": 622.0,
+    "met_mw": 622.0,
+    "demand_yesterday_mw": 515.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Gujarat",
     "region": "Western",
-    "demand_mw": 25418.0,
-    "met_mw": 25418.0,
-    "demand_yesterday_mw": 23762.0,
+    "demand_mw": 21702.0,
+    "met_mw": 21702.0,
+    "demand_yesterday_mw": 20024.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Haryana",
     "region": "Northern",
-    "demand_mw": 8683.0,
-    "met_mw": 8683.0,
-    "demand_yesterday_mw": 6516.0,
+    "demand_mw": 7517.0,
+    "met_mw": 7517.0,
+    "demand_yesterday_mw": 5807.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 12.6,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-    "date": "2026-12-21"
-   },
-   {
-    "state": "Himachal Pradesh",
-    "region": "Northern",
-    "demand_mw": 1803.0,
-    "met_mw": 1803.0,
-    "demand_yesterday_mw": 1790.0,
-    "shortage_mw": 14.0,
-    "shortage_pct": 0.78,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Jammu & Kashmir",
     "region": "Northern",
-    "demand_mw": 2870.0,
-    "met_mw": 2870.0,
-    "demand_yesterday_mw": 2796.0,
+    "demand_mw": 2938.0,
+    "met_mw": 2938.0,
+    "demand_yesterday_mw": 2990.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 5.3,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
+    "date": "2026-12-21"
+   },
+   {
+    "state": "Jharkhand",
+    "region": "Eastern",
+    "demand_mw": 1913.0,
+    "met_mw": 1913.0,
+    "demand_yesterday_mw": 1907.0,
+    "shortage_mw": 0,
+    "shortage_pct": 0.0,
+    "energy_shortage_mu": 0.8,
+    "source": "Vidyut PRAVAH",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
@@ -8198,12 +8194,12 @@
     "region": "Southern",
     "demand_mw": 16067.0,
     "met_mw": 16067.0,
-    "demand_yesterday_mw": 14756.0,
+    "demand_yesterday_mw": 12728.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
@@ -8211,77 +8207,90 @@
     "region": "Southern",
     "demand_mw": 3613.0,
     "met_mw": 3613.0,
-    "demand_yesterday_mw": 2949.0,
+    "demand_yesterday_mw": 3395.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
-    "state": "Madhya Pradesh",
+    "state": "Maharashtra",
     "region": "Western",
-    "demand_mw": 18278.0,
-    "met_mw": 18278.0,
-    "demand_yesterday_mw": 17971.0,
+    "demand_mw": 27097.0,
+    "met_mw": 27097.0,
+    "demand_yesterday_mw": 25458.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
-    "energy_shortage_mu": 8.9,
+    "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Manipur",
     "region": "North-Eastern",
-    "demand_mw": 226.0,
-    "met_mw": 226.0,
-    "demand_yesterday_mw": 201.0,
+    "demand_mw": 189.0,
+    "met_mw": 189.0,
+    "demand_yesterday_mw": 280.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0.1,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Meghalaya",
     "region": "North-Eastern",
-    "demand_mw": 304.0,
-    "met_mw": 304.0,
-    "demand_yesterday_mw": 295.0,
+    "demand_mw": 339.0,
+    "met_mw": 339.0,
+    "demand_yesterday_mw": 330.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Mizoram",
     "region": "North-Eastern",
-    "demand_mw": 148.0,
-    "met_mw": 148.0,
-    "demand_yesterday_mw": 146.0,
+    "demand_mw": 172.0,
+    "met_mw": 172.0,
+    "demand_yesterday_mw": 168.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Odisha",
     "region": "Eastern",
-    "demand_mw": 4815.0,
-    "met_mw": 4815.0,
-    "demand_yesterday_mw": 5251.0,
+    "demand_mw": 4952.0,
+    "met_mw": 4952.0,
+    "demand_yesterday_mw": 5586.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 1.0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
+    "date": "2026-12-21"
+   },
+   {
+    "state": "Tamil Nadu",
+    "region": "Southern",
+    "demand_mw": 17646.0,
+    "met_mw": 17646.0,
+    "demand_yesterday_mw": 16304.0,
+    "shortage_mw": 0,
+    "shortage_pct": 0.0,
+    "energy_shortage_mu": 0,
+    "source": "Vidyut PRAVAH",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
@@ -8289,90 +8298,64 @@
     "region": "Southern",
     "demand_mw": 13675.0,
     "met_mw": 13675.0,
-    "demand_yesterday_mw": 13108.0,
+    "demand_yesterday_mw": 11010.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Tripura",
     "region": "North-Eastern",
-    "demand_mw": 183.0,
-    "met_mw": 183.0,
-    "demand_yesterday_mw": 147.0,
+    "demand_mw": 238.0,
+    "met_mw": 238.0,
+    "demand_yesterday_mw": 221.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Uttar Pradesh",
     "region": "Northern",
-    "demand_mw": 15567.0,
-    "met_mw": 15567.0,
-    "demand_yesterday_mw": 15089.0,
+    "demand_mw": 17612.0,
+    "met_mw": 17612.0,
+    "demand_yesterday_mw": 17500.0,
     "shortage_mw": 850.0,
-    "shortage_pct": 5.46,
+    "shortage_pct": 4.83,
     "energy_shortage_mu": 9.8,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-    "date": "2026-12-21"
-   },
-   {
-    "state": "Uttarakhand",
-    "region": "Northern",
-    "demand_mw": 1768.0,
-    "met_mw": 1768.0,
-    "demand_yesterday_mw": 1541.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0.1,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "West Bengal",
     "region": "Eastern",
-    "demand_mw": 6578.0,
-    "met_mw": 6578.0,
-    "demand_yesterday_mw": 5851.0,
+    "demand_mw": 7380.0,
+    "met_mw": 7380.0,
+    "demand_yesterday_mw": 6705.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-    "date": "2026-12-21"
-   },
-   {
-    "state": "Chandigarh",
-    "region": "Northern",
-    "demand_mw": 192.0,
-    "met_mw": 192.0,
-    "demand_yesterday_mw": 157.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    },
    {
     "state": "Puducherry",
     "region": "Southern",
-    "demand_mw": 368.0,
-    "met_mw": 368.0,
-    "demand_yesterday_mw": 325.0,
+    "demand_mw": 399.0,
+    "met_mw": 399.0,
+    "demand_yesterday_mw": 348.0,
     "shortage_mw": 0,
     "shortage_pct": 0.0,
     "energy_shortage_mu": 0,
     "source": "Vidyut PRAVAH",
-    "scraped_at": "2026-12-21T15:51:53.055925+05:30",
+    "scraped_at": "2026-12-21T17:05:52.468337+05:30",
     "date": "2026-12-21"
    }
   ]
@@ -8785,42 +8768,66 @@
    "rtm_price": 10.0,
    "rtm_mcp_rs_mwh": 10000.0,
    "mcv_mw": 5386.5
+  },
+  {
+   "slot": "17:00-17:15",
+   "rtm_price": 10.0,
+   "rtm_mcp_rs_mwh": 10000.0,
+   "mcv_mw": 4093.7
+  },
+  {
+   "slot": "17:15-17:30",
+   "rtm_price": 10.0,
+   "rtm_mcp_rs_mwh": 10000.0,
+   "mcv_mw": 1861.78
+  },
+  {
+   "slot": "17:30-17:45",
+   "rtm_price": 10.0,
+   "rtm_mcp_rs_mwh": 10000.0,
+   "mcv_mw": 1739.5
+  },
+  {
+   "slot": "17:45-18:00",
+   "rtm_price": 10.0,
+   "rtm_mcp_rs_mwh": 10000.0,
+   "mcv_mw": 1174.47
   }
  ],
  "iex_rtm": {
   "status": "ok",
   "date": "21-12-2026",
-  "scraped_at": "2026-12-21T15:51:53.055925+05:30",
-  "mcp": 5.41,
-  "mcp_rs_mwh": 5406.88,
+  "scraped_at": "2026-12-21T17:05:52.468337+05:30",
+  "mcp": 5.66,
+  "mcp_rs_mwh": 5662.06,
   "min_mcp": 2300.34,
   "max_mcp": 10000.0,
-  "mcv_mwh": 115269.76,
-  "purchase_mwh": 345177.62,
-  "sell_mwh": 178537.7,
+  "mcv_mwh": 117487.12,
+  "purchase_mwh": 413975.45,
+  "sell_mwh": 180755.08,
   "source": "https://www.iexindia.com/market-data/real-time-market/market-snapshot",
-  "blocks": 68
+  "blocks": 72
  },
  "_storageLive": {
-  "storage_mw": 83.0,
-  "transnational_mw": 2221.0,
-  "as_of": "2026-12-21T15:51:53.055925+05:30",
+  "storage_mw": 5439.0,
+  "transnational_mw": 1341.0,
+  "as_of": "2026-12-21T17:05:52.468337+05:30",
   "source": "MERIT India",
   "note": "Storage is PSP + BESS combined; MERIT does not split them."
  },
  "_meritMix": {
-  "demand_mw": 228077.0,
-  "thermal_mw": 162223.0,
-  "gas_mw": 3093.0,
-  "nuclear_mw": 5420.0,
-  "hydro_mw": 6006.0,
-  "renewable_mw": 53904.0,
-  "other_mw": 4206.0,
-  "storage_mw": 83.0,
-  "transnational_mw": 2221.0,
-  "generation_total_mw": 234852.0,
+  "demand_mw": 226718.0,
+  "thermal_mw": 168643.0,
+  "gas_mw": 5297.0,
+  "nuclear_mw": 5690.0,
+  "hydro_mw": 20477.0,
+  "renewable_mw": 18914.0,
+  "other_mw": 4094.0,
+  "storage_mw": 5439.0,
+  "transnational_mw": 1341.0,
+  "generation_total_mw": 223115.0,
   "source": "MERIT India",
-  "as_of": "2026-12-21T15:51:53.055925+05:30"
+  "as_of": "2026-12-21T17:05:52.468337+05:30"
  },
  "_installedCapacity": {
   "thermal_mw": 250869.87,
@@ -8832,7 +8839,7 @@
   "source": "NPP / CEA"
  },
  "_sources": {
-  "captured_at_ist": "2026-12-21T15:51:53.055925+05:30",
+  "captured_at_ist": "2026-12-21T17:05:52.468337+05:30",
   "fields": [
    {
     "field": "National demand & generation mix",
@@ -8840,7 +8847,7 @@
     "url": "https://npp.gov.in/dashBoard/demandmet1chartdata?date=2026-12-21",
     "status": "ok",
     "tried": [],
-    "as_of": "15:43 IST"
+    "as_of": "16:59 IST"
    },
    {
     "field": "All-India price & shortage",
@@ -8848,13 +8855,13 @@
     "url": "https://vidyutpravah.in/",
     "status": "ok",
     "tried": [],
-    "as_of": "15:45 - 16:00 dated 21 DEC 2026"
+    "as_of": "17:00 - 17:15 dated 21 DEC 2026"
    },
    {
     "field": "State-wise demand & shortage",
     "source": "Vidyut PRAVAH, Ministry of Power",
     "url": "https://vidyutpravah.in/state-data/<state>",
-    "status": "ok (21 states), 11 unavailable",
+    "status": "ok (19 states), 13 unavailable",
     "tried": []
    },
    {
@@ -8884,22 +8891,22 @@
     "field": "RTM MCP / volume / blocks",
     "source": "Indian Energy Exchange (IEX)",
     "url": "https://www.iexindia.com/market-data/real-time-market/market-snapshot",
-    "status": "ok (68 blocks)",
+    "status": "ok (72 blocks)",
     "tried": [],
     "as_of": "Delivery day 21-12-2026"
    },
    {
     "field": "Grid frequency",
-    "source": "-",
+    "source": "Grid-India / NLDC Daily PSP report",
     "url": "https://webapi.grid-india.in/api/v1/file (DAILY_PSP_REPORT)",
-    "as_of": "-",
-    "status": "UNAVAILABLE - no live feed, and no PSP profile stored yet; shown blank",
+    "as_of": "2026-12-20 - published the morning after, so about a day behind live",
+    "status": "ok (96 blocks; latest 49.97 Hz at 23:45)",
     "tried": [
-     "grid-india.in (real-time)",
-     "report.grid-india.in",
-     "nldc.in",
-     "wrldc.in",
-     "meritindia.in"
+     "grid-india.in (real-time): no live feed",
+     "report.grid-india.in: no live feed",
+     "nldc.in: no live feed",
+     "wrldc.in: no live feed",
+     "meritindia.in: no live feed"
     ]
    }
   ]

@@ -1,12 +1,12 @@
 {
- "scraped_at": "2026-12-28T15:29:59.519156+05:30",
+ "scraped_at": "2026-12-28T17:00:19.408404+05:30",
  "is_snapshot": true,
  "snapshot_date": "2026-12-28",
- "snapshot_time": "15:29",
+ "snapshot_time": "17:00",
  "iex_dam": {
   "status": "ok",
   "date": "28-12-2026",
-  "scraped_at": "2026-12-28T15:29:59.519156+05:30",
+  "scraped_at": "2026-12-28T17:00:19.408404+05:30",
   "mcp": 5.34,
   "mcp_rs_mwh": 5336.23,
   "min_mcp": 2590.58,
@@ -788,54 +788,23 @@
  },
  "posoco": {
   "status": "ok",
-  "scraped_at": "2026-12-28T15:29:59.519156+05:30",
+  "scraped_at": "2026-12-28T17:00:19.408404+05:30",
   "national": {
-   "demand_mw": 221192,
-   "generation_mw": 223107,
-   "deficit_mw": 0,
+   "demand_mw": 221257,
+   "generation_mw": 219956,
+   "deficit_mw": 1301,
    "surplus_mw": null,
    "freq": null,
    "peak_today_mw": 242784,
    "min_today_mw": 153142
   },
-  "regional": [
-   {
-    "region": "Northern",
-    "demand_mw": 55809.0,
-    "generation_mw": 54945.0,
-    "shortage_mw": 864.0
-   },
-   {
-    "region": "Western",
-    "demand_mw": 72555.0,
-    "generation_mw": 72555.0,
-    "shortage_mw": 0
-   },
-   {
-    "region": "Southern",
-    "demand_mw": 63512.0,
-    "generation_mw": 63512.0,
-    "shortage_mw": 0
-   },
-   {
-    "region": "Eastern",
-    "demand_mw": 18209.0,
-    "generation_mw": 18209.0,
-    "shortage_mw": 0
-   },
-   {
-    "region": "North-Eastern",
-    "demand_mw": 1112.0,
-    "generation_mw": 1112.0,
-    "shortage_mw": 0
-   }
-  ],
+  "regional": [],
   "source": "NPP real-time chart API"
  },
  "_national": {
-  "demand_mw": 221192,
-  "generation_mw": 223107,
-  "deficit_mw": 0,
+  "demand_mw": 221257,
+  "generation_mw": 219956,
+  "deficit_mw": 1301,
   "surplus_mw": null,
   "freq": null,
   "peak_today_mw": 242784,
@@ -844,31 +813,31 @@
  "merit": {
   "status": "ok",
   "source": "NPP / CEA real-time",
-  "as_of": "2026-12-28T15:25:32+05:30",
+  "as_of": "2026-12-28T16:57:32+05:30",
   "generation_table": [
    {
     "source": "Thermal",
-    "generation_mw": 136176
+    "generation_mw": 162157
    },
    {
     "source": "Solar",
-    "generation_mw": 66281
-   },
-   {
-    "source": "Wind",
-    "generation_mw": 7775
-   },
-   {
-    "source": "Nuclear",
-    "generation_mw": 6377
+    "generation_mw": 24308
    },
    {
     "source": "Hydro",
-    "generation_mw": 4784
+    "generation_mw": 16232
+   },
+   {
+    "source": "Wind",
+    "generation_mw": 8423
+   },
+   {
+    "source": "Nuclear",
+    "generation_mw": 6375
    },
    {
     "source": "Gas",
-    "generation_mw": 1714
+    "generation_mw": 2461
    }
   ]
  },
@@ -1735,8 +1704,28 @@
    "demand_mw": 221143
   },
   {
-   "time": "15:25",
-   "demand_mw": 221192
+   "time": "15:39",
+   "demand_mw": 221379
+  },
+  {
+   "time": "15:55",
+   "demand_mw": 221921
+  },
+  {
+   "time": "16:13",
+   "demand_mw": 219066
+  },
+  {
+   "time": "16:31",
+   "demand_mw": 221158
+  },
+  {
+   "time": "16:49",
+   "demand_mw": 222059
+  },
+  {
+   "time": "16:57",
+   "demand_mw": 221257
   }
  ],
  "_dbStats": {
@@ -6849,23 +6838,14 @@
  },
  "_curtailment": [],
  "_reCapacity": {
-  "total_re_mw": 239660.97454999998,
-  "large_hydro_mw": 52064.66,
-  "solar_mw": 164594.75455,
-  "wind_mw": 58136.88999999999,
-  "small_hydro_mw": 5181.76,
+  "total_re_mw": 256507.17,
+  "large_hydro_mw": 52314.66,
+  "solar_mw": null,
+  "wind_mw": null,
+  "small_hydro_mw": null,
   "as_of": "23-Dec-2026",
   "source": "NPP / CEA installed capacity",
-  "note": "RES excludes large hydro. Solar/wind split from the CEA Installed Capacity report, 2026-07.",
-  "biomass_mw": 10869.17,
-  "waste_to_energy_mw": 878.4,
-  "nuclear_mw": 8780.0,
-  "coal_mw": 224157.5,
-  "lignite_mw": 6620.0,
-  "gas_mw": 20122.419,
-  "diesel_mw": 589.204,
-  "split_source": "CEA monthly Installed Capacity report",
-  "split_month": "2026-07"
+  "note": "RES excludes large hydro. NPP does not publish the solar/wind split, so those are left blank."
  },
  "_storageData": {
   "status": "ok",
@@ -7905,115 +7885,14 @@
    "14:47",
    "15:05",
    "15:23",
-   "15:25"
+   "15:39",
+   "15:55",
+   "16:13",
+   "16:31",
+   "16:49",
+   "16:57"
   ],
   "series": {
-   "Solar": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    209,
-    267,
-    244,
-    237,
-    783,
-    838,
-    1171,
-    1989,
-    4077,
-    7341,
-    14108,
-    23673,
-    35015,
-    46089,
-    54656,
-    62211,
-    68314,
-    73364,
-    77582,
-    82654,
-    85057,
-    86290,
-    87081,
-    87219,
-    87027,
-    85254,
-    81499,
-    82250,
-    81424,
-    79363,
-    76276,
-    74358,
-    71395,
-    66748,
-    66281
-   ],
-   "Hydro": [
-    5646,
-    4912,
-    5403,
-    5654,
-    5217,
-    5230,
-    5185,
-    4982,
-    5001,
-    5058,
-    5140,
-    5106,
-    5369,
-    5141,
-    5422,
-    5412,
-    5546,
-    5842,
-    6258,
-    6597,
-    8079,
-    11217,
-    14421,
-    15837,
-    17134,
-    17537,
-    14465,
-    13690,
-    11510,
-    9811,
-    9573,
-    8521,
-    7228,
-    6430,
-    5863,
-    5498,
-    5418,
-    5391,
-    5470,
-    5479,
-    5685,
-    5569,
-    5147,
-    5249,
-    5195,
-    5322,
-    5431,
-    5395,
-    5387,
-    4780,
-    4784
-   ],
    "Wind": [
     11131,
     11403,
@@ -8065,7 +7944,70 @@
     7799,
     7702,
     7712,
-    7775
+    7734,
+    7809,
+    8223,
+    8574,
+    8560,
+    8423
+   ],
+   "Solar": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    209,
+    267,
+    244,
+    237,
+    783,
+    838,
+    1171,
+    1989,
+    4077,
+    7341,
+    14108,
+    23673,
+    35015,
+    46089,
+    54656,
+    62211,
+    68314,
+    73364,
+    77582,
+    82654,
+    85057,
+    86290,
+    87081,
+    87219,
+    87027,
+    85254,
+    81499,
+    82250,
+    81424,
+    79363,
+    76276,
+    74358,
+    71395,
+    66748,
+    61958,
+    56053,
+    49434,
+    40312,
+    29185,
+    24308
    ],
    "Thermal": [
     133961,
@@ -8118,7 +8060,70 @@
     126309,
     130712,
     135623,
-    136176
+    140865,
+    146844,
+    148307,
+    155189,
+    159710,
+    162157
+   ],
+   "Hydro": [
+    5646,
+    4912,
+    5403,
+    5654,
+    5217,
+    5230,
+    5185,
+    4982,
+    5001,
+    5058,
+    5140,
+    5106,
+    5369,
+    5141,
+    5422,
+    5412,
+    5546,
+    5842,
+    6258,
+    6597,
+    8079,
+    11217,
+    14421,
+    15837,
+    17134,
+    17537,
+    14465,
+    13690,
+    11510,
+    9811,
+    9573,
+    8521,
+    7228,
+    6430,
+    5863,
+    5498,
+    5418,
+    5391,
+    5470,
+    5479,
+    5685,
+    5569,
+    5147,
+    5249,
+    5195,
+    5322,
+    5431,
+    5395,
+    5387,
+    4780,
+    4985,
+    5207,
+    6480,
+    8969,
+    14751,
+    16232
    ],
    "Gas": [
     1545,
@@ -8171,7 +8176,12 @@
     1546,
     1596,
     1713,
-    1714
+    1786,
+    1891,
+    2012,
+    2215,
+    2342,
+    2461
    ],
    "Nuclear": [
     6443,
@@ -8224,11 +8234,16 @@
     6376,
     6376,
     6379,
-    6377
+    6371,
+    6363,
+    6386,
+    6370,
+    6367,
+    6375
    ]
   },
   "source": "NPP real-time chart API",
-  "as_of": "2026-12-28T15:25:32+05:30"
+  "as_of": "2026-12-28T16:57:32+05:30"
  },
  "vidyut_pravah": {
   "status": "ok",
@@ -9023,21 +9038,57 @@
    "rtm_price": 3.3,
    "rtm_mcp_rs_mwh": 3300.44,
    "mcv_mw": 7232.99
+  },
+  {
+   "slot": "16:30-16:45",
+   "rtm_price": 3.538,
+   "rtm_mcp_rs_mwh": 3538.18,
+   "mcv_mw": 6965.29
+  },
+  {
+   "slot": "16:45-17:00",
+   "rtm_price": 4.47,
+   "rtm_mcp_rs_mwh": 4470.09,
+   "mcv_mw": 8027.9
+  },
+  {
+   "slot": "17:00-17:15",
+   "rtm_price": 4.569,
+   "rtm_mcp_rs_mwh": 4568.52,
+   "mcv_mw": 7150.47
+  },
+  {
+   "slot": "17:15-17:30",
+   "rtm_price": 6.999,
+   "rtm_mcp_rs_mwh": 6999.09,
+   "mcv_mw": 8092.04
+  },
+  {
+   "slot": "17:30-17:45",
+   "rtm_price": 10.0,
+   "rtm_mcp_rs_mwh": 10000.0,
+   "mcv_mw": 7487.7
+  },
+  {
+   "slot": "17:45-18:00",
+   "rtm_price": 10.0,
+   "rtm_mcp_rs_mwh": 10000.0,
+   "mcv_mw": 6003.7
   }
  ],
  "iex_rtm": {
   "status": "ok",
   "date": "28-12-2026",
-  "scraped_at": "2026-12-28T15:29:59.519156+05:30",
-  "mcp": 3.13,
-  "mcp_rs_mwh": 3133.73,
+  "scraped_at": "2026-12-28T17:00:19.408404+05:30",
+  "mcp": 3.42,
+  "mcp_rs_mwh": 3422.25,
   "min_mcp": 1738.93,
-  "max_mcp": 8106.52,
-  "mcv_mwh": 139291.3,
-  "purchase_mwh": 167115.33,
-  "sell_mwh": 264404.17,
+  "max_mcp": 10000.0,
+  "mcv_mwh": 150223.07,
+  "purchase_mwh": 184725.58,
+  "sell_mwh": 277928.35,
   "source": "https://www.iexindia.com/market-data/real-time-market/market-snapshot",
-  "blocks": 66
+  "blocks": 72
  },
  "_storageLive": {
   "storage_mw": 2.0,
@@ -9070,7 +9121,7 @@
   "source": "NPP / CEA"
  },
  "_sources": {
-  "captured_at_ist": "2026-12-28T15:29:59.519156+05:30",
+  "captured_at_ist": "2026-12-28T17:00:19.408404+05:30",
   "fields": [
    {
     "field": "National demand & generation mix",
@@ -9078,29 +9129,34 @@
     "url": "https://npp.gov.in/dashBoard/demandmet1chartdata?date=2026-12-28",
     "status": "ok",
     "tried": [],
-    "as_of": "15:25 IST"
+    "as_of": "16:57 IST"
    },
    {
     "field": "All-India price & shortage",
-    "source": "Vidyut PRAVAH, Ministry of Power",
-    "url": "https://vidyutpravah.in/",
-    "status": "ok",
-    "tried": [],
-    "as_of": "15:15 - 15:30 dated 28 DEC 2026"
+    "source": "-",
+    "url": "-",
+    "status": "UNAVAILABLE - every source failed",
+    "tried": [
+     "Vidyut PRAVAH, Ministry of Power: HTTPError: 500 Server Error: Internal Server Error for url: https://vidyutpravah.in/"
+    ]
    },
    {
     "field": "State-wise demand & shortage",
-    "source": "Vidyut PRAVAH, Ministry of Power",
-    "url": "https://vidyutpravah.in/state-data/<state>",
-    "status": "ok (30 states), 2 unavailable",
-    "tried": []
+    "source": "-",
+    "url": "-",
+    "status": "UNAVAILABLE - every source failed",
+    "tried": [
+     "Vidyut PRAVAH, Ministry of Power: ValueError: no state pages parsed"
+    ]
    },
    {
     "field": "Storage dispatch & trans-national exchange",
-    "source": "MERIT India",
-    "url": "https://meritindia.in/Dashboard/BindAllIndiaMap",
-    "status": "ok",
-    "tried": []
+    "source": "-",
+    "url": "-",
+    "status": "UNAVAILABLE - every source failed",
+    "tried": [
+     "MERIT India: HTTPError: 500 Server Error: Internal Server Error for url: https://meritindia.in/Dashboard/BindAllIndiaMap"
+    ]
    },
    {
     "field": "Installed capacity (RES / hydro / thermal / nuclear)",
@@ -9122,22 +9178,22 @@
     "field": "RTM MCP / volume / blocks",
     "source": "Indian Energy Exchange (IEX)",
     "url": "https://www.iexindia.com/market-data/real-time-market/market-snapshot",
-    "status": "ok (66 blocks)",
+    "status": "ok (72 blocks)",
     "tried": [],
     "as_of": "Delivery day 28-12-2026"
    },
    {
     "field": "Grid frequency",
-    "source": "-",
+    "source": "Grid-India / NLDC Daily PSP report",
     "url": "https://webapi.grid-india.in/api/v1/file (DAILY_PSP_REPORT)",
-    "as_of": "-",
-    "status": "UNAVAILABLE - no live feed, and no PSP profile stored yet; shown blank",
+    "as_of": "2026-12-27 - published the morning after, so about a day behind live",
+    "status": "ok (96 blocks; latest 50.0 Hz at 23:45)",
     "tried": [
-     "grid-india.in (real-time)",
-     "report.grid-india.in",
-     "nldc.in",
-     "wrldc.in",
-     "meritindia.in"
+     "grid-india.in (real-time): no live feed",
+     "report.grid-india.in: no live feed",
+     "nldc.in: no live feed",
+     "wrldc.in: no live feed",
+     "meritindia.in: no live feed"
     ]
    }
   ]

@@ -1,8 +1,8 @@
 {
- "scraped_at": "2026-12-31T12:34:53.044847+05:30",
+ "scraped_at": "2026-12-31T17:07:07.838749+05:30",
  "is_snapshot": true,
  "snapshot_date": "2026-12-31",
- "snapshot_time": "12:34",
+ "snapshot_time": "17:07",
  "iex_dam": {
   "id": 839,
   "scraped_at": "2026-12-30T17:25:04.791989",
@@ -15,57 +15,57 @@
   "status": "ok"
  },
  "posoco": {
+  "status": "ok",
+  "scraped_at": "2026-12-31T17:07:07.838749+05:30",
   "national": {
-   "id": 13,
-   "scraped_at": "2026-09-03T12:27:42.584594",
-   "demand_mw": 250000.0,
-   "generation_mw": null,
+   "demand_mw": 227120,
+   "generation_mw": 227710,
+   "deficit_mw": 0,
    "surplus_mw": null,
-   "deficit_mw": null,
-   "grid_freq_hz": null,
-   "peak_demand_mw": null,
-   "peak_met_mw": null,
-   "source": "FALLBACK:vidyutpravah.in"
+   "freq": null,
+   "peak_today_mw": 251953,
+   "min_today_mw": 160929
   },
-  "status": "ok"
+  "regional": [],
+  "source": "NPP real-time chart API"
  },
  "_national": {
-  "demand_mw": 250000.0,
-  "generation_mw": null,
-  "deficit_mw": null,
+  "demand_mw": 227120,
+  "generation_mw": 227710,
+  "deficit_mw": 0,
   "surplus_mw": null,
-  "freq": null
+  "freq": null,
+  "peak_today_mw": 251953,
+  "min_today_mw": 160929
  },
  "merit": {
   "status": "ok",
+  "source": "NPP / CEA real-time",
+  "as_of": "2026-12-31T16:57:32+05:30",
   "generation_table": [
    {
-    "source": "Thermal (Coal)",
-    "generation_mw": 166131.0
+    "source": "Thermal",
+    "generation_mw": 167327
    },
    {
-    "source": "Renewable (RES)",
-    "generation_mw": 24421.0
+    "source": "Solar",
+    "generation_mw": 26052
    },
    {
     "source": "Hydro",
-    "generation_mw": 16920.0
+    "generation_mw": 17629
+   },
+   {
+    "source": "Wind",
+    "generation_mw": 7303
    },
    {
     "source": "Nuclear",
-    "generation_mw": 6432.0
-   },
-   {
-    "source": "Storage",
-    "generation_mw": 5430.0
-   },
-   {
-    "source": "Other RES",
-    "generation_mw": 4061.0
+    "generation_mw": 6468
    },
    {
     "source": "Gas",
-    "generation_mw": 2958.0
+    "generation_mw": 2931
    }
   ]
  },
@@ -364,7 +364,208 @@
    "raw_html_length": 29355
   }
  ],
- "_nationalTrend": [],
+ "_nationalTrend": [
+  {
+   "time": "00:01",
+   "demand_mw": 168945
+  },
+  {
+   "time": "00:21",
+   "demand_mw": 169480
+  },
+  {
+   "time": "00:41",
+   "demand_mw": 168549
+  },
+  {
+   "time": "01:01",
+   "demand_mw": 167376
+  },
+  {
+   "time": "01:23",
+   "demand_mw": 167532
+  },
+  {
+   "time": "01:43",
+   "demand_mw": 166307
+  },
+  {
+   "time": "02:05",
+   "demand_mw": 163819
+  },
+  {
+   "time": "02:29",
+   "demand_mw": 164031
+  },
+  {
+   "time": "02:49",
+   "demand_mw": 162114
+  },
+  {
+   "time": "03:11",
+   "demand_mw": 161313
+  },
+  {
+   "time": "03:31",
+   "demand_mw": 161739
+  },
+  {
+   "time": "03:51",
+   "demand_mw": 162212
+  },
+  {
+   "time": "04:13",
+   "demand_mw": 164228
+  },
+  {
+   "time": "04:33",
+   "demand_mw": 165159
+  },
+  {
+   "time": "04:55",
+   "demand_mw": 167341
+  },
+  {
+   "time": "05:15",
+   "demand_mw": 172850
+  },
+  {
+   "time": "05:37",
+   "demand_mw": 180644
+  },
+  {
+   "time": "05:57",
+   "demand_mw": 185878
+  },
+  {
+   "time": "06:17",
+   "demand_mw": 193723
+  },
+  {
+   "time": "06:39",
+   "demand_mw": 203182
+  },
+  {
+   "time": "06:59",
+   "demand_mw": 212129
+  },
+  {
+   "time": "07:21",
+   "demand_mw": 221233
+  },
+  {
+   "time": "07:41",
+   "demand_mw": 226752
+  },
+  {
+   "time": "08:01",
+   "demand_mw": 228217
+  },
+  {
+   "time": "08:23",
+   "demand_mw": 238314
+  },
+  {
+   "time": "08:43",
+   "demand_mw": 243941
+  },
+  {
+   "time": "09:03",
+   "demand_mw": 245811
+  },
+  {
+   "time": "09:25",
+   "demand_mw": 251206
+  },
+  {
+   "time": "09:45",
+   "demand_mw": 251933
+  },
+  {
+   "time": "10:07",
+   "demand_mw": 249120
+  },
+  {
+   "time": "10:27",
+   "demand_mw": 248913
+  },
+  {
+   "time": "10:47",
+   "demand_mw": 248226
+  },
+  {
+   "time": "11:09",
+   "demand_mw": 243840
+  },
+  {
+   "time": "11:29",
+   "demand_mw": 241269
+  },
+  {
+   "time": "11:49",
+   "demand_mw": 240892
+  },
+  {
+   "time": "12:09",
+   "demand_mw": 235675
+  },
+  {
+   "time": "12:29",
+   "demand_mw": 234240
+  },
+  {
+   "time": "12:49",
+   "demand_mw": 231544
+  },
+  {
+   "time": "13:09",
+   "demand_mw": 227623
+  },
+  {
+   "time": "13:31",
+   "demand_mw": 225622
+  },
+  {
+   "time": "13:51",
+   "demand_mw": 227850
+  },
+  {
+   "time": "14:13",
+   "demand_mw": 225881
+  },
+  {
+   "time": "14:33",
+   "demand_mw": 229435
+  },
+  {
+   "time": "14:55",
+   "demand_mw": 230665
+  },
+  {
+   "time": "15:15",
+   "demand_mw": 228621
+  },
+  {
+   "time": "15:35",
+   "demand_mw": 229415
+  },
+  {
+   "time": "15:55",
+   "demand_mw": 228575
+  },
+  {
+   "time": "16:17",
+   "demand_mw": 225290
+  },
+  {
+   "time": "16:37",
+   "demand_mw": 224744
+  },
+  {
+   "time": "16:57",
+   "demand_mw": 227120
+  }
+ ],
  "_dbStats": {
   "iex_dam_summary": {
    "count": 839,
@@ -99840,18 +100041,15 @@
   "note": "Installed capacity. CEA reports RES as Small Hydro + Wind + Solar + Biomass + Waste; large hydro is counted separately. Published a few weeks after month end, so the newest figure usually lags by a month or two."
  },
  "_sources": {
-  "captured_at_ist": "2026-12-31T12:34:53.044847+05:30",
+  "captured_at_ist": "2026-12-31T17:07:07.838749+05:30",
   "fields": [
    {
     "field": "National demand & generation mix",
-    "source": "-",
-    "url": "-",
-    "status": "UNAVAILABLE - every source failed",
-    "tried": [
-     "NPP real-time chart API (behind CEA home page): ConnectionError: HTTPSConnectionPool(host='npp.gov.in', port=443): Max retries exceeded with url: /dashBoard/d",
-     "NPP landing-page counters (daily totals): ConnectionError: HTTPSConnectionPool(host='npp.gov.in', port=443): Max retries exceeded with url: / (Caused by",
-     "Vidyut PRAVAH all-India: ConnectionError: HTTPSConnectionPool(host='vidyutpravah.in', port=443): Max retries exceeded with url: / (Caus"
-    ]
+    "source": "NPP real-time chart API (behind CEA home page)",
+    "url": "https://npp.gov.in/dashBoard/demandmet1chartdata?date=2026-12-31",
+    "status": "ok",
+    "tried": [],
+    "as_of": "16:57 IST"
    },
    {
     "field": "All-India price & shortage",
@@ -99859,7 +100057,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "Vidyut PRAVAH, Ministry of Power: ConnectionError: HTTPSConnectionPool(host='vidyutpravah.in', port=443): Max retries exceeded with url: / (Caus"
+     "Vidyut PRAVAH, Ministry of Power: ReadTimeout: HTTPSConnectionPool(host='vidyutpravah.in', port=443): Read timed out. (read timeout=25)"
     ]
    },
    {
@@ -99877,7 +100075,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "MERIT India: ConnectionError: HTTPSConnectionPool(host='meritindia.in', port=443): Max retries exceeded with url: /Dashboar"
+     "MERIT India: skipped - step deadline reached"
     ]
    },
    {
@@ -99886,7 +100084,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "NPP landing counters (CEA): ConnectionError: HTTPSConnectionPool(host='npp.gov.in', port=443): Max retries exceeded with url: / (Caused by"
+     "NPP landing counters (CEA): skipped - step deadline reached"
     ]
    },
    {
@@ -99895,7 +100093,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "Indian Energy Exchange (IEX): ConnectionError: HTTPSConnectionPool(host='www.iexindia.com', port=443): Max retries exceeded with url: /marke"
+     "Indian Energy Exchange (IEX): skipped - step deadline reached"
     ]
    },
    {
@@ -99904,7 +100102,7 @@
     "url": "-",
     "status": "UNAVAILABLE - every source failed",
     "tried": [
-     "Indian Energy Exchange (IEX): ConnectionError: HTTPSConnectionPool(host='www.iexindia.com', port=443): Max retries exceeded with url: /marke"
+     "Indian Energy Exchange (IEX): skipped - step deadline reached"
     ]
    },
    {
@@ -99922,5 +100120,382 @@
     ]
    }
   ]
+ },
+ "_genTrend": {
+  "times": [
+   "00:01",
+   "00:21",
+   "00:39",
+   "00:59",
+   "01:17",
+   "01:35",
+   "01:55",
+   "02:19",
+   "02:41",
+   "03:01",
+   "03:23",
+   "03:43",
+   "04:03",
+   "04:25",
+   "04:45",
+   "05:07",
+   "05:27",
+   "05:49",
+   "06:09",
+   "06:29",
+   "06:51",
+   "07:11",
+   "07:33",
+   "07:53",
+   "08:13",
+   "08:33",
+   "08:55",
+   "09:15",
+   "09:37",
+   "09:57",
+   "10:17",
+   "10:39",
+   "10:59",
+   "11:21",
+   "11:41",
+   "12:01",
+   "12:21",
+   "12:41",
+   "13:01",
+   "13:21",
+   "13:43",
+   "14:03",
+   "14:25",
+   "14:45",
+   "15:07",
+   "15:27",
+   "15:47",
+   "16:07",
+   "16:29",
+   "16:49",
+   "16:57"
+  ],
+  "series": {
+   "Thermal": [
+    136103,
+    137374,
+    137369,
+    null,
+    137167,
+    135950,
+    135033,
+    133821,
+    131874,
+    130512,
+    131101,
+    132017,
+    132256,
+    134608,
+    135857,
+    139171,
+    146495,
+    151705,
+    153419,
+    160590,
+    165661,
+    169016,
+    170518,
+    170950,
+    170799,
+    170634,
+    167088,
+    166075,
+    164287,
+    159703,
+    154204,
+    149301,
+    143940,
+    85442,
+    134425,
+    128679,
+    126502,
+    124331,
+    122271,
+    119371,
+    121762,
+    124439,
+    128166,
+    134749,
+    138573,
+    144894,
+    151119,
+    153342,
+    160902,
+    165313,
+    167327
+   ],
+   "Gas": [
+    1473,
+    1494,
+    1489,
+    1546,
+    1532,
+    1538,
+    1519,
+    1510,
+    1523,
+    1536,
+    1569,
+    1571,
+    1555,
+    1567,
+    1573,
+    1557,
+    1558,
+    1607,
+    1621,
+    1606,
+    1657,
+    1671,
+    1697,
+    1752,
+    1797,
+    1803,
+    1755,
+    1687,
+    1605,
+    1590,
+    1589,
+    1575,
+    1582,
+    1497,
+    1586,
+    1583,
+    1593,
+    1582,
+    1582,
+    1587,
+    1598,
+    1599,
+    1615,
+    1641,
+    1734,
+    1784,
+    1976,
+    2252,
+    2482,
+    2865,
+    2931
+   ],
+   "Hydro": [
+    6031,
+    5777,
+    5528,
+    5505,
+    5733,
+    5737,
+    5679,
+    6105,
+    6116,
+    6081,
+    6177,
+    6175,
+    6267,
+    6215,
+    6465,
+    6508,
+    7035,
+    7996,
+    9201,
+    11973,
+    15484,
+    17532,
+    17512,
+    15326,
+    14870,
+    14113,
+    11956,
+    10321,
+    8188,
+    7775,
+    6862,
+    5829,
+    5682,
+    5694,
+    5177,
+    5159,
+    5137,
+    5022,
+    4999,
+    4830,
+    5235,
+    5091,
+    5181,
+    5283,
+    5500,
+    5390,
+    6391,
+    7476,
+    10038,
+    16090,
+    17629
+   ],
+   "Nuclear": [
+    6479,
+    6495,
+    6507,
+    null,
+    6512,
+    6514,
+    6509,
+    6515,
+    6509,
+    6520,
+    6508,
+    6507,
+    6536,
+    6522,
+    6511,
+    6545,
+    6526,
+    6540,
+    6551,
+    6541,
+    6554,
+    6534,
+    6549,
+    6532,
+    6537,
+    6539,
+    6558,
+    6530,
+    6530,
+    6528,
+    6512,
+    6514,
+    6502,
+    6512,
+    6510,
+    6497,
+    6488,
+    6476,
+    6485,
+    6486,
+    6464,
+    6455,
+    6465,
+    6458,
+    6466,
+    6462,
+    6442,
+    6486,
+    6459,
+    6455,
+    6468
+   ],
+   "Wind": [
+    19692,
+    20022,
+    19837,
+    null,
+    19063,
+    19045,
+    18788,
+    18403,
+    18309,
+    18401,
+    18049,
+    17594,
+    17706,
+    17575,
+    17048,
+    16440,
+    16487,
+    16249,
+    16455,
+    16278,
+    16125,
+    15389,
+    15213,
+    14794,
+    14491,
+    13824,
+    12811,
+    11562,
+    10097,
+    9122,
+    8495,
+    7953,
+    7578,
+    4590,
+    6932,
+    6786,
+    6611,
+    6419,
+    6278,
+    6164,
+    6064,
+    6090,
+    6065,
+    6183,
+    6107,
+    6225,
+    6413,
+    6511,
+    6794,
+    7084,
+    7303
+   ],
+   "Solar": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    187,
+    220,
+    236,
+    407,
+    412,
+    1038,
+    2310,
+    5304,
+    10695,
+    18680,
+    28992,
+    40229,
+    51694,
+    61279,
+    66283,
+    74560,
+    80312,
+    84039,
+    57120,
+    90013,
+    91406,
+    91242,
+    91172,
+    89846,
+    89350,
+    87340,
+    85383,
+    82132,
+    77928,
+    72470,
+    66653,
+    59900,
+    51829,
+    40500,
+    30372,
+    26052
+   ]
+  },
+  "source": "NPP real-time chart API",
+  "as_of": "2026-12-31T16:57:32+05:30"
  }
 }

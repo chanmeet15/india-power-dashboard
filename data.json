@@ -1,874 +1,71 @@
 {
- "scraped_at": "2027-01-01T10:17:15.796358+05:30",
+ "scraped_at": "2027-01-01T13:09:24.305289",
  "is_snapshot": true,
  "snapshot_date": "2027-01-01",
- "snapshot_time": "10:17",
+ "snapshot_time": "13:09 IST",
  "iex_dam": {
-  "status": "ok",
-  "date": "01-01-2027",
-  "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-  "mcp": 4.56,
-  "mcp_rs_mwh": 4564.82,
-  "min_mcp": 2102.52,
-  "max_mcp": 10000.0,
-  "mcv_mwh": 184245.57,
-  "purchase_mwh": 344960.38,
-  "sell_mwh": 461319.2,
-  "source": "https://www.iexindia.com/market-data/day-ahead-market/market-snapshot",
-  "blocks": [
-   {
-    "block": "00:00 - 00:15",
-    "time": "00:00 - 00:15",
-    "mcp": 2700.71,
-    "purchase_mw": 10574.5,
-    "sell_mw": 20771.2,
-    "mcv_mw": 6021.5
-   },
-   {
-    "block": "00:15 - 00:30",
-    "time": "00:15 - 00:30",
-    "mcp": 2749.31,
-    "purchase_mw": 11013.9,
-    "sell_mw": 21866.6,
-    "mcv_mw": 6120.1
-   },
-   {
-    "block": "00:30 - 00:45",
-    "time": "00:30 - 00:45",
-    "mcp": 2770.34,
-    "purchase_mw": 11797.7,
-    "sell_mw": 22761.0,
-    "mcv_mw": 6553.7
-   },
-   {
-    "block": "00:45 - 01:00",
-    "time": "00:45 - 01:00",
-    "mcp": 2938.58,
-    "purchase_mw": 12823.0,
-    "sell_mw": 24004.9,
-    "mcv_mw": 7437.2
-   },
-   {
-    "block": "01:00 - 01:15",
-    "time": "01:00 - 01:15",
-    "mcp": 2938.99,
-    "purchase_mw": 13534.0,
-    "sell_mw": 24974.0,
-    "mcv_mw": 8144.3
-   },
-   {
-    "block": "01:15 - 01:30",
-    "time": "01:15 - 01:30",
-    "mcp": 2909.89,
-    "purchase_mw": 13331.4,
-    "sell_mw": 25670.8,
-    "mcv_mw": 8193.7
-   },
-   {
-    "block": "01:30 - 01:45",
-    "time": "01:30 - 01:45",
-    "mcp": 2800.53,
-    "purchase_mw": 13307.3,
-    "sell_mw": 25945.0,
-    "mcv_mw": 8196.17
-   },
-   {
-    "block": "01:45 - 02:00",
-    "time": "01:45 - 02:00",
-    "mcp": 2790.94,
-    "purchase_mw": 13516.5,
-    "sell_mw": 26611.3,
-    "mcv_mw": 8432.55
-   },
-   {
-    "block": "02:00 - 02:15",
-    "time": "02:00 - 02:15",
-    "mcp": 2770.41,
-    "purchase_mw": 13335.3,
-    "sell_mw": 27172.8,
-    "mcv_mw": 8702.11
-   },
-   {
-    "block": "02:15 - 02:30",
-    "time": "02:15 - 02:30",
-    "mcp": 2749.85,
-    "purchase_mw": 13269.9,
-    "sell_mw": 27038.3,
-    "mcv_mw": 8815.7
-   },
-   {
-    "block": "02:30 - 02:45",
-    "time": "02:30 - 02:45",
-    "mcp": 2700.59,
-    "purchase_mw": 13840.6,
-    "sell_mw": 27129.4,
-    "mcv_mw": 9063.77
-   },
-   {
-    "block": "02:45 - 03:00",
-    "time": "02:45 - 03:00",
-    "mcp": 2700.23,
-    "purchase_mw": 13722.1,
-    "sell_mw": 27024.9,
-    "mcv_mw": 9191.18
-   },
-   {
-    "block": "03:00 - 03:15",
-    "time": "03:00 - 03:15",
-    "mcp": 2680.84,
-    "purchase_mw": 13531.6,
-    "sell_mw": 27381.0,
-    "mcv_mw": 9313.5
-   },
-   {
-    "block": "03:15 - 03:30",
-    "time": "03:15 - 03:30",
-    "mcp": 2500.91,
-    "purchase_mw": 12684.5,
-    "sell_mw": 27476.2,
-    "mcv_mw": 9091.92
-   },
-   {
-    "block": "03:30 - 03:45",
-    "time": "03:30 - 03:45",
-    "mcp": 2499.24,
-    "purchase_mw": 12144.9,
-    "sell_mw": 27251.3,
-    "mcv_mw": 8805.3
-   },
-   {
-    "block": "03:45 - 04:00",
-    "time": "03:45 - 04:00",
-    "mcp": 2383.61,
-    "purchase_mw": 11575.5,
-    "sell_mw": 26107.1,
-    "mcv_mw": 8335.7
-   },
-   {
-    "block": "04:00 - 04:15",
-    "time": "04:00 - 04:15",
-    "mcp": 2383.18,
-    "purchase_mw": 10834.3,
-    "sell_mw": 25820.7,
-    "mcv_mw": 7592.3
-   },
-   {
-    "block": "04:15 - 04:30",
-    "time": "04:15 - 04:30",
-    "mcp": 2499.29,
-    "purchase_mw": 11143.4,
-    "sell_mw": 25155.9,
-    "mcv_mw": 7912.0
-   },
-   {
-    "block": "04:30 - 04:45",
-    "time": "04:30 - 04:45",
-    "mcp": 2700.17,
-    "purchase_mw": 13272.8,
-    "sell_mw": 24301.5,
-    "mcv_mw": 7925.1
-   },
-   {
-    "block": "04:45 - 05:00",
-    "time": "04:45 - 05:00",
-    "mcp": 2770.59,
-    "purchase_mw": 13773.8,
-    "sell_mw": 23231.4,
-    "mcv_mw": 7467.4
-   },
-   {
-    "block": "05:00 - 05:15",
-    "time": "05:00 - 05:15",
-    "mcp": 2909.78,
-    "purchase_mw": 14075.6,
-    "sell_mw": 22050.6,
-    "mcv_mw": 7130.2
-   },
-   {
-    "block": "05:15 - 05:30",
-    "time": "05:15 - 05:30",
-    "mcp": 2999.62,
-    "purchase_mw": 14000.1,
-    "sell_mw": 21154.3,
-    "mcv_mw": 7034.2
-   },
-   {
-    "block": "05:30 - 05:45",
-    "time": "05:30 - 05:45",
-    "mcp": 3153.57,
-    "purchase_mw": 14621.7,
-    "sell_mw": 19365.2,
-    "mcv_mw": 7615.9
-   },
-   {
-    "block": "05:45 - 06:00",
-    "time": "05:45 - 06:00",
-    "mcp": 3548.86,
-    "purchase_mw": 15305.9,
-    "sell_mw": 18228.0,
-    "mcv_mw": 7768.5
-   },
-   {
-    "block": "06:00 - 06:15",
-    "time": "06:00 - 06:15",
-    "mcp": 3967.17,
-    "purchase_mw": 16487.0,
-    "sell_mw": 17171.3,
-    "mcv_mw": 8793.1
-   },
-   {
-    "block": "06:15 - 06:30",
-    "time": "06:15 - 06:30",
-    "mcp": 4470.33,
-    "purchase_mw": 16395.8,
-    "sell_mw": 14200.9,
-    "mcv_mw": 8452.5
-   },
-   {
-    "block": "06:30 - 06:45",
-    "time": "06:30 - 06:45",
-    "mcp": 4992.77,
-    "purchase_mw": 17421.1,
-    "sell_mw": 11845.7,
-    "mcv_mw": 8597.3
-   },
-   {
-    "block": "06:45 - 07:00",
-    "time": "06:45 - 07:00",
-    "mcp": 7621.87,
-    "purchase_mw": 18141.1,
-    "sell_mw": 10523.8,
-    "mcv_mw": 8657.1
-   },
-   {
-    "block": "07:00 - 07:15",
-    "time": "07:00 - 07:15",
-    "mcp": 7807.71,
-    "purchase_mw": 19180.2,
-    "sell_mw": 10518.9,
-    "mcv_mw": 9804.3
-   },
-   {
-    "block": "07:15 - 07:30",
-    "time": "07:15 - 07:30",
-    "mcp": 10000.0,
-    "purchase_mw": 20331.9,
-    "sell_mw": 9856.0,
-    "mcv_mw": 9851.0
-   },
-   {
-    "block": "07:30 - 07:45",
-    "time": "07:30 - 07:45",
-    "mcp": 10000.0,
-    "purchase_mw": 21393.8,
-    "sell_mw": 9160.8,
-    "mcv_mw": 9155.8
-   },
-   {
-    "block": "07:45 - 08:00",
-    "time": "07:45 - 08:00",
-    "mcp": 10000.0,
-    "purchase_mw": 20672.4,
-    "sell_mw": 7695.2,
-    "mcv_mw": 7690.18
-   },
-   {
-    "block": "08:00 - 08:15",
-    "time": "08:00 - 08:15",
-    "mcp": 10000.0,
-    "purchase_mw": 21214.4,
-    "sell_mw": 7445.1,
-    "mcv_mw": 7445.09
-   },
-   {
-    "block": "08:15 - 08:30",
-    "time": "08:15 - 08:30",
-    "mcp": 10000.0,
-    "purchase_mw": 21494.1,
-    "sell_mw": 6996.2,
-    "mcv_mw": 6996.2
-   },
-   {
-    "block": "08:30 - 08:45",
-    "time": "08:30 - 08:45",
-    "mcp": 10000.0,
-    "purchase_mw": 21199.7,
-    "sell_mw": 7695.8,
-    "mcv_mw": 7695.8
-   },
-   {
-    "block": "08:45 - 09:00",
-    "time": "08:45 - 09:00",
-    "mcp": 10000.0,
-    "purchase_mw": 19646.8,
-    "sell_mw": 7963.5,
-    "mcv_mw": 7963.5
-   },
-   {
-    "block": "09:00 - 09:15",
-    "time": "09:00 - 09:15",
-    "mcp": 10000.0,
-    "purchase_mw": 21676.7,
-    "sell_mw": 9247.1,
-    "mcv_mw": 9247.1
-   },
-   {
-    "block": "09:15 - 09:30",
-    "time": "09:15 - 09:30",
-    "mcp": 10000.0,
-    "purchase_mw": 20582.0,
-    "sell_mw": 10319.3,
-    "mcv_mw": 10319.29
-   },
-   {
-    "block": "09:30 - 09:45",
-    "time": "09:30 - 09:45",
-    "mcp": 4825.86,
-    "purchase_mw": 19180.3,
-    "sell_mw": 12213.5,
-    "mcv_mw": 10257.9
-   },
-   {
-    "block": "09:45 - 10:00",
-    "time": "09:45 - 10:00",
-    "mcp": 4497.13,
-    "purchase_mw": 17126.9,
-    "sell_mw": 12842.3,
-    "mcv_mw": 9415.2
-   },
-   {
-    "block": "10:00 - 10:15",
-    "time": "10:00 - 10:15",
-    "mcp": 3538.68,
-    "purchase_mw": 15983.4,
-    "sell_mw": 15368.9,
-    "mcv_mw": 9010.7
-   },
-   {
-    "block": "10:15 - 10:30",
-    "time": "10:15 - 10:30",
-    "mcp": 3499.16,
-    "purchase_mw": 15023.9,
-    "sell_mw": 19009.1,
-    "mcv_mw": 9773.4
-   },
-   {
-    "block": "10:30 - 10:45",
-    "time": "10:30 - 10:45",
-    "mcp": 3072.84,
-    "purchase_mw": 13951.7,
-    "sell_mw": 22023.8,
-    "mcv_mw": 9104.5
-   },
-   {
-    "block": "10:45 - 11:00",
-    "time": "10:45 - 11:00",
-    "mcp": 2832.06,
-    "purchase_mw": 13687.7,
-    "sell_mw": 24446.3,
-    "mcv_mw": 8978.8
-   },
-   {
-    "block": "11:00 - 11:15",
-    "time": "11:00 - 11:15",
-    "mcp": 2650.33,
-    "purchase_mw": 13553.9,
-    "sell_mw": 26969.5,
-    "mcv_mw": 9629.7
-   },
-   {
-    "block": "11:15 - 11:30",
-    "time": "11:15 - 11:30",
-    "mcp": 2600.16,
-    "purchase_mw": 12950.7,
-    "sell_mw": 28518.5,
-    "mcv_mw": 9667.2
-   },
-   {
-    "block": "11:30 - 11:45",
-    "time": "11:30 - 11:45",
-    "mcp": 2522.78,
-    "purchase_mw": 12296.2,
-    "sell_mw": 30223.7,
-    "mcv_mw": 9478.6
-   },
-   {
-    "block": "11:45 - 12:00",
-    "time": "11:45 - 12:00",
-    "mcp": 2510.31,
-    "purchase_mw": 11929.3,
-    "sell_mw": 31063.7,
-    "mcv_mw": 9423.2
-   },
-   {
-    "block": "12:00 - 12:15",
-    "time": "12:00 - 12:15",
-    "mcp": 2499.69,
-    "purchase_mw": 11565.2,
-    "sell_mw": 33527.7,
-    "mcv_mw": 9491.6
-   },
-   {
-    "block": "12:15 - 12:30",
-    "time": "12:15 - 12:30",
-    "mcp": 2499.68,
-    "purchase_mw": 11659.4,
-    "sell_mw": 34913.7,
-    "mcv_mw": 9585.8
-   },
-   {
-    "block": "12:30 - 12:45",
-    "time": "12:30 - 12:45",
-    "mcp": 2500.07,
-    "purchase_mw": 11824.1,
-    "sell_mw": 36301.7,
-    "mcv_mw": 9732.6
-   },
-   {
-    "block": "12:45 - 13:00",
-    "time": "12:45 - 13:00",
-    "mcp": 2499.26,
-    "purchase_mw": 11867.7,
-    "sell_mw": 37143.2,
-    "mcv_mw": 9793.99
-   },
-   {
-    "block": "13:00 - 13:15",
-    "time": "13:00 - 13:15",
-    "mcp": 2140.27,
-    "purchase_mw": 11347.5,
-    "sell_mw": 38999.6,
-    "mcv_mw": 9985.1
-   },
-   {
-    "block": "13:15 - 13:30",
-    "time": "13:15 - 13:30",
-    "mcp": 2102.52,
-    "purchase_mw": 11160.2,
-    "sell_mw": 39433.3,
-    "mcv_mw": 9863.4
-   },
-   {
-    "block": "13:30 - 13:45",
-    "time": "13:30 - 13:45",
-    "mcp": 2183.13,
-    "purchase_mw": 11417.5,
-    "sell_mw": 38829.3,
-    "mcv_mw": 9863.2
-   },
-   {
-    "block": "13:45 - 14:00",
-    "time": "13:45 - 14:00",
-    "mcp": 2165.9,
-    "purchase_mw": 11626.0,
-    "sell_mw": 38328.8,
-    "mcv_mw": 10072.45
-   },
-   {
-    "block": "14:00 - 14:15",
-    "time": "14:00 - 14:15",
-    "mcp": 2260.74,
-    "purchase_mw": 12262.5,
-    "sell_mw": 36128.6,
-    "mcv_mw": 10352.3
-   },
-   {
-    "block": "14:15 - 14:30",
-    "time": "14:15 - 14:30",
-    "mcp": 2279.06,
-    "purchase_mw": 12443.2,
-    "sell_mw": 34566.9,
-    "mcv_mw": 10411.3
-   },
-   {
-    "block": "14:30 - 14:45",
-    "time": "14:30 - 14:45",
-    "mcp": 2260.11,
-    "purchase_mw": 11220.6,
-    "sell_mw": 31346.2,
-    "mcv_mw": 9508.7
-   },
-   {
-    "block": "14:45 - 15:00",
-    "time": "14:45 - 15:00",
-    "mcp": 2190.19,
-    "purchase_mw": 10801.8,
-    "sell_mw": 29776.0,
-    "mcv_mw": 9180.4
-   },
-   {
-    "block": "15:00 - 15:15",
-    "time": "15:00 - 15:15",
-    "mcp": 2574.73,
-    "purchase_mw": 12240.7,
-    "sell_mw": 26370.8,
-    "mcv_mw": 9493.77
-   },
-   {
-    "block": "15:15 - 15:30",
-    "time": "15:15 - 15:30",
-    "mcp": 2819.96,
-    "purchase_mw": 13156.6,
-    "sell_mw": 24589.1,
-    "mcv_mw": 9449.1
-   },
-   {
-    "block": "15:30 - 15:45",
-    "time": "15:30 - 15:45",
-    "mcp": 2999.82,
-    "purchase_mw": 14544.4,
-    "sell_mw": 20906.3,
-    "mcv_mw": 10098.53
-   },
-   {
-    "block": "15:45 - 16:00",
-    "time": "15:45 - 16:00",
-    "mcp": 3138.41,
-    "purchase_mw": 16074.8,
-    "sell_mw": 18723.3,
-    "mcv_mw": 10205.9
-   },
-   {
-    "block": "16:00 - 16:15",
-    "time": "16:00 - 16:15",
-    "mcp": 3459.07,
-    "purchase_mw": 17852.0,
-    "sell_mw": 15089.7,
-    "mcv_mw": 10027.56
-   },
-   {
-    "block": "16:15 - 16:30",
-    "time": "16:15 - 16:30",
-    "mcp": 3758.81,
-    "purchase_mw": 18789.1,
-    "sell_mw": 14024.1,
-    "mcv_mw": 9735.9
-   },
-   {
-    "block": "16:30 - 16:45",
-    "time": "16:30 - 16:45",
-    "mcp": 4470.53,
-    "purchase_mw": 20397.7,
-    "sell_mw": 12757.3,
-    "mcv_mw": 10354.06
-   },
-   {
-    "block": "16:45 - 17:00",
-    "time": "16:45 - 17:00",
-    "mcp": 5999.91,
-    "purchase_mw": 20286.6,
-    "sell_mw": 10458.6,
-    "mcv_mw": 9941.8
-   },
-   {
-    "block": "17:00 - 17:15",
-    "time": "17:00 - 17:15",
-    "mcp": 10000.0,
-    "purchase_mw": 16343.0,
-    "sell_mw": 6495.3,
-    "mcv_mw": 6294.5
-   },
-   {
-    "block": "17:15 - 17:30",
-    "time": "17:15 - 17:30",
-    "mcp": 10000.0,
-    "purchase_mw": 17533.5,
-    "sell_mw": 5385.8,
-    "mcv_mw": 5384.99
-   },
-   {
-    "block": "17:30 - 17:45",
-    "time": "17:30 - 17:45",
-    "mcp": 10000.0,
-    "purchase_mw": 19532.2,
-    "sell_mw": 4566.6,
-    "mcv_mw": 4565.8
-   },
-   {
-    "block": "17:45 - 18:00",
-    "time": "17:45 - 18:00",
-    "mcp": 10000.0,
-    "purchase_mw": 20497.4,
-    "sell_mw": 4905.8,
-    "mcv_mw": 4905.0
-   },
-   {
-    "block": "18:00 - 18:15",
-    "time": "18:00 - 18:15",
-    "mcp": 10000.0,
-    "purchase_mw": 19999.9,
-    "sell_mw": 3969.6,
-    "mcv_mw": 3968.79
-   },
-   {
-    "block": "18:15 - 18:30",
-    "time": "18:15 - 18:30",
-    "mcp": 10000.0,
-    "purchase_mw": 19508.3,
-    "sell_mw": 3534.9,
-    "mcv_mw": 3534.1
-   },
-   {
-    "block": "18:30 - 18:45",
-    "time": "18:30 - 18:45",
-    "mcp": 10000.0,
-    "purchase_mw": 18503.7,
-    "sell_mw": 3531.4,
-    "mcv_mw": 3530.6
-   },
-   {
-    "block": "18:45 - 19:00",
-    "time": "18:45 - 19:00",
-    "mcp": 10000.0,
-    "purchase_mw": 17087.0,
-    "sell_mw": 3489.5,
-    "mcv_mw": 3488.7
-   },
-   {
-    "block": "19:00 - 19:15",
-    "time": "19:00 - 19:15",
-    "mcp": 10000.0,
-    "purchase_mw": 13506.2,
-    "sell_mw": 3518.2,
-    "mcv_mw": 3492.4
-   },
-   {
-    "block": "19:15 - 19:30",
-    "time": "19:15 - 19:30",
-    "mcp": 9999.36,
-    "purchase_mw": 12453.6,
-    "sell_mw": 3914.9,
-    "mcv_mw": 3680.1
-   },
-   {
-    "block": "19:30 - 19:45",
-    "time": "19:30 - 19:45",
-    "mcp": 4900.58,
-    "purchase_mw": 11649.9,
-    "sell_mw": 5054.5,
-    "mcv_mw": 3719.5
-   },
-   {
-    "block": "19:45 - 20:00",
-    "time": "19:45 - 20:00",
-    "mcp": 4610.96,
-    "purchase_mw": 11486.4,
-    "sell_mw": 5679.9,
-    "mcv_mw": 3664.8
-   },
-   {
-    "block": "20:00 - 20:15",
-    "time": "20:00 - 20:15",
-    "mcp": 4444.73,
-    "purchase_mw": 10835.9,
-    "sell_mw": 7739.7,
-    "mcv_mw": 3871.3
-   },
-   {
-    "block": "20:15 - 20:30",
-    "time": "20:15 - 20:30",
-    "mcp": 4223.45,
-    "purchase_mw": 10790.4,
-    "sell_mw": 9401.9,
-    "mcv_mw": 4118.0
-   },
-   {
-    "block": "20:30 - 20:45",
-    "time": "20:30 - 20:45",
-    "mcp": 4100.48,
-    "purchase_mw": 11154.6,
-    "sell_mw": 10958.2,
-    "mcv_mw": 4135.93
-   },
-   {
-    "block": "20:45 - 21:00",
-    "time": "20:45 - 21:00",
-    "mcp": 3809.65,
-    "purchase_mw": 11060.0,
-    "sell_mw": 12835.9,
-    "mcv_mw": 4700.6
-   },
-   {
-    "block": "21:00 - 21:15",
-    "time": "21:00 - 21:15",
-    "mcp": 3700.78,
-    "purchase_mw": 11817.9,
-    "sell_mw": 14934.6,
-    "mcv_mw": 5641.73
-   },
-   {
-    "block": "21:15 - 21:30",
-    "time": "21:15 - 21:30",
-    "mcp": 3582.04,
-    "purchase_mw": 11667.5,
-    "sell_mw": 15756.2,
-    "mcv_mw": 5710.3
-   },
-   {
-    "block": "21:30 - 21:45",
-    "time": "21:30 - 21:45",
-    "mcp": 3501.97,
-    "purchase_mw": 11207.9,
-    "sell_mw": 16830.4,
-    "mcv_mw": 5460.0
-   },
-   {
-    "block": "21:45 - 22:00",
-    "time": "21:45 - 22:00",
-    "mcp": 3459.44,
-    "purchase_mw": 10949.2,
-    "sell_mw": 17653.9,
-    "mcv_mw": 5595.3
-   },
-   {
-    "block": "22:00 - 22:15",
-    "time": "22:00 - 22:15",
-    "mcp": 3139.08,
-    "purchase_mw": 11432.7,
-    "sell_mw": 17911.5,
-    "mcv_mw": 5609.0
-   },
-   {
-    "block": "22:15 - 22:30",
-    "time": "22:15 - 22:30",
-    "mcp": 3062.2,
-    "purchase_mw": 11340.3,
-    "sell_mw": 18164.4,
-    "mcv_mw": 5648.6
-   },
-   {
-    "block": "22:30 - 22:45",
-    "time": "22:30 - 22:45",
-    "mcp": 2944.89,
-    "purchase_mw": 11233.2,
-    "sell_mw": 18706.4,
-    "mcv_mw": 5596.2
-   },
-   {
-    "block": "22:45 - 23:00",
-    "time": "22:45 - 23:00",
-    "mcp": 2909.9,
-    "purchase_mw": 10989.8,
-    "sell_mw": 19631.7,
-    "mcv_mw": 5555.4
-   },
-   {
-    "block": "23:00 - 23:15",
-    "time": "23:00 - 23:15",
-    "mcp": 2894.19,
-    "purchase_mw": 10867.6,
-    "sell_mw": 20997.3,
-    "mcv_mw": 5564.1
-   },
-   {
-    "block": "23:15 - 23:30",
-    "time": "23:15 - 23:30",
-    "mcp": 2776.23,
-    "purchase_mw": 10707.8,
-    "sell_mw": 21618.8,
-    "mcv_mw": 5458.2
-   },
-   {
-    "block": "23:30 - 23:45",
-    "time": "23:30 - 23:45",
-    "mcp": 2750.93,
-    "purchase_mw": 10484.4,
-    "sell_mw": 21931.4,
-    "mcv_mw": 5289.8
-   },
-   {
-    "block": "23:45 - 24:00",
-    "time": "23:45 - 24:00",
-    "mcp": 2650.83,
-    "purchase_mw": 10112.3,
-    "sell_mw": 22131.6,
-    "mcv_mw": 5379.63
-   }
-  ]
+  "id": 842,
+  "scraped_at": "2027-01-01T10:17:33.598875",
+  "date": "2027-01-01",
+  "mcp": null,
+  "mcv_mwh": null,
+  "purchase_bid_mwh": 1.0,
+  "sell_bid_mwh": 1.0,
+  "blocks": [],
+  "status": "ok"
  },
  "posoco": {
-  "status": "ok",
-  "scraped_at": "2027-01-01T10:17:15.796358+05:30",
   "national": {
-   "demand_mw": 245115,
-   "generation_mw": 246766,
-   "deficit_mw": 0,
+   "id": 13,
+   "scraped_at": "2026-09-03T12:27:42.584594",
+   "demand_mw": 250000.0,
+   "generation_mw": null,
    "surplus_mw": null,
-   "freq": null,
-   "peak_today_mw": 248773,
-   "min_today_mw": 162829
+   "deficit_mw": null,
+   "grid_freq_hz": null,
+   "peak_demand_mw": null,
+   "peak_met_mw": null,
+   "source": "FALLBACK:vidyutpravah.in"
   },
-  "regional": [
-   {
-    "region": "Northern",
-    "demand_mw": 72098.0,
-    "generation_mw": 71234.0,
-    "shortage_mw": 864.0
-   },
-   {
-    "region": "Western",
-    "demand_mw": 77435.0,
-    "generation_mw": 77435.0,
-    "shortage_mw": 0
-   },
-   {
-    "region": "Southern",
-    "demand_mw": 32307.0,
-    "generation_mw": 32307.0,
-    "shortage_mw": 0
-   },
-   {
-    "region": "Eastern",
-    "demand_mw": 21533.0,
-    "generation_mw": 21533.0,
-    "shortage_mw": 0
-   },
-   {
-    "region": "North-Eastern",
-    "demand_mw": 1729.0,
-    "generation_mw": 1729.0,
-    "shortage_mw": 0
-   }
-  ],
-  "source": "NPP real-time chart API"
+  "status": "ok"
  },
  "_national": {
-  "demand_mw": 245115,
-  "generation_mw": 246766,
-  "deficit_mw": 0,
+  "demand_mw": 250000.0,
+  "generation_mw": null,
+  "deficit_mw": null,
   "surplus_mw": null,
-  "freq": null,
-  "peak_today_mw": 248773,
-  "min_today_mw": 162829
+  "freq": null
  },
  "merit": {
   "status": "ok",
-  "source": "NPP / CEA real-time",
-  "as_of": "2027-01-01T10:09:32+05:30",
   "generation_table": [
    {
-    "source": "Thermal",
-    "generation_mw": 147524
+    "source": "Thermal (Coal)",
+    "generation_mw": 165308.0
    },
    {
-    "source": "Solar",
-    "generation_mw": 73086
-   },
-   {
-    "source": "Wind",
-    "generation_mw": 12089
-   },
-   {
-    "source": "Nuclear",
-    "generation_mw": 6501
+    "source": "Renewable (RES)",
+    "generation_mw": 23986.0
    },
    {
     "source": "Hydro",
-    "generation_mw": 5972
+    "generation_mw": 18450.0
+   },
+   {
+    "source": "Storage",
+    "generation_mw": 6651.0
+   },
+   {
+    "source": "Nuclear",
+    "generation_mw": 6470.0
+   },
+   {
+    "source": "Other RES",
+    "generation_mw": 4192.0
    },
    {
     "source": "Gas",
-    "generation_mw": 1594
+    "generation_mw": 3241.0
    }
   ]
  },
@@ -1033,401 +230,68 @@
   {
    "date": "2026-12-31",
    "avg_mcp": 4799.88,
-   "min_mcp": 2284.87,
-   "max_mcp": 10000.0
-  },
-  {
-   "date": "2027-01-01",
-   "avg_mcp": 4564.82,
-   "min_mcp": 2102.52,
-   "max_mcp": 10000.0
+   "min_mcp": 4799.88,
+   "max_mcp": 4799.88
   }
  ],
  "_stateData": [
   {
+   "scraped_at": "2026-12-04T17:17:21.955042",
+   "date": "2026-12-04",
    "state": "Andhra Pradesh",
    "region": "Southern",
-   "demand_mw": 12864.0,
-   "met_mw": 12864.0,
-   "demand_yesterday_mw": 3942.0,
+   "demand_mw": 11383.0,
+   "met_mw": 11383.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
+   "source": "SLDC"
   },
   {
-   "state": "Assam",
-   "region": "North-Eastern",
-   "demand_mw": 1143.0,
-   "met_mw": 1143.0,
-   "demand_yesterday_mw": 1139.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Bihar",
-   "region": "Eastern",
-   "demand_mw": 6790.0,
-   "met_mw": 6790.0,
-   "demand_yesterday_mw": 5778.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0.9,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Chhattisgarh",
-   "region": "Western",
-   "demand_mw": 4611.0,
-   "met_mw": 4611.0,
-   "demand_yesterday_mw": 4825.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Delhi",
-   "region": "Northern",
-   "demand_mw": 5621.0,
-   "met_mw": 5621.0,
-   "demand_yesterday_mw": 4886.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Goa",
-   "region": "Western",
-   "demand_mw": 567.0,
-   "met_mw": 567.0,
-   "demand_yesterday_mw": 634.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Gujarat",
-   "region": "Western",
-   "demand_mw": 25196.0,
-   "met_mw": 25196.0,
-   "demand_yesterday_mw": 26225.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Haryana",
-   "region": "Northern",
-   "demand_mw": 9232.0,
-   "met_mw": 9232.0,
-   "demand_yesterday_mw": 9548.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 12.6,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Himachal Pradesh",
-   "region": "Northern",
-   "demand_mw": 2181.0,
-   "met_mw": 2181.0,
-   "demand_yesterday_mw": 2129.0,
-   "shortage_mw": 14.0,
-   "shortage_pct": 0.64,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Jammu & Kashmir",
-   "region": "Northern",
-   "demand_mw": 3147.0,
-   "met_mw": 3147.0,
-   "demand_yesterday_mw": 3105.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 5.3,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Jharkhand",
-   "region": "Eastern",
-   "demand_mw": 2199.0,
-   "met_mw": 2199.0,
-   "demand_yesterday_mw": 2048.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0.8,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Karnataka",
-   "region": "Southern",
-   "demand_mw": 16165.0,
-   "met_mw": 16165.0,
-   "demand_yesterday_mw": 16702.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Kerala",
-   "region": "Southern",
-   "demand_mw": 2917.0,
-   "met_mw": 2917.0,
-   "demand_yesterday_mw": 3358.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Madhya Pradesh",
-   "region": "Western",
-   "demand_mw": 20579.0,
-   "met_mw": 20579.0,
-   "demand_yesterday_mw": 20337.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 8.9,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Maharashtra",
-   "region": "Western",
-   "demand_mw": 26482.0,
-   "met_mw": 26482.0,
-   "demand_yesterday_mw": 28430.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Manipur",
-   "region": "North-Eastern",
-   "demand_mw": 217.0,
-   "met_mw": 217.0,
-   "demand_yesterday_mw": 217.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0.1,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Meghalaya",
-   "region": "North-Eastern",
-   "demand_mw": 275.0,
-   "met_mw": 275.0,
-   "demand_yesterday_mw": 279.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Mizoram",
-   "region": "North-Eastern",
-   "demand_mw": 94.0,
-   "met_mw": 94.0,
-   "demand_yesterday_mw": 114.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Odisha",
-   "region": "Eastern",
-   "demand_mw": 5114.0,
-   "met_mw": 5114.0,
-   "demand_yesterday_mw": 5243.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 1.0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
+   "scraped_at": "2026-12-31T17:14:04.526390",
+   "date": "2026-12-31",
    "state": "Punjab",
    "region": "Northern",
-   "demand_mw": 9379.0,
-   "met_mw": 9379.0,
-   "demand_yesterday_mw": 9384.0,
+   "demand_mw": 4703.0,
+   "met_mw": 4703.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
-   "energy_shortage_mu": 5.5,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
+   "source": "SLDC"
   },
   {
-   "state": "Rajasthan",
+   "scraped_at": "2026-12-31T17:14:06.610640",
+   "date": "2026-12-31",
+   "state": "Delhi",
    "region": "Northern",
-   "demand_mw": 17602.0,
-   "met_mw": 17602.0,
-   "demand_yesterday_mw": 18493.0,
+   "demand_mw": 4039.0,
+   "met_mw": 4039.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
+   "source": "SLDC"
   },
   {
-   "state": "Sikkim",
-   "region": "Eastern",
-   "demand_mw": 89.0,
-   "met_mw": 89.0,
-   "demand_yesterday_mw": 105.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
+   "scraped_at": "2026-12-31T17:14:08.339425",
+   "date": "2026-12-31",
    "state": "Uttar Pradesh",
    "region": "Northern",
-   "demand_mw": 22299.0,
-   "met_mw": 22299.0,
-   "demand_yesterday_mw": 20467.0,
-   "shortage_mw": 850.0,
-   "shortage_pct": 3.81,
-   "energy_shortage_mu": 9.8,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Uttarakhand",
-   "region": "Northern",
-   "demand_mw": 2371.0,
-   "met_mw": 2371.0,
-   "demand_yesterday_mw": 2205.0,
+   "demand_mw": 32673.0,
+   "met_mw": 32673.0,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
-   "energy_shortage_mu": 0.1,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
+   "source": "SLDC"
   },
   {
-   "state": "West Bengal",
+   "scraped_at": "2026-12-31T17:15:37.137841",
+   "date": "2026-12-31",
+   "state": "Odisha",
    "region": "Eastern",
-   "demand_mw": 7341.0,
-   "met_mw": 7341.0,
-   "demand_yesterday_mw": 7699.0,
+   "demand_mw": 5169.69,
+   "met_mw": 5169.69,
    "shortage_mw": 0,
    "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Chandigarh",
-   "region": "Northern",
-   "demand_mw": 266.0,
-   "met_mw": 266.0,
-   "demand_yesterday_mw": 251.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
-  },
-  {
-   "state": "Puducherry",
-   "region": "Southern",
-   "demand_mw": 361.0,
-   "met_mw": 361.0,
-   "demand_yesterday_mw": 404.0,
-   "shortage_mw": 0,
-   "shortage_pct": 0.0,
-   "energy_shortage_mu": 0,
-   "source": "Vidyut PRAVAH",
-   "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-   "date": "2027-01-01"
+   "source": "SLDC"
   }
  ],
- "_regionalData": [
-  {
-   "region": "Northern",
-   "demand_mw": 72098.0,
-   "generation_mw": 71234.0,
-   "shortage_mw": 864.0
-  },
-  {
-   "region": "Western",
-   "demand_mw": 77435.0,
-   "generation_mw": 77435.0,
-   "shortage_mw": 0
-  },
-  {
-   "region": "Southern",
-   "demand_mw": 32307.0,
-   "generation_mw": 32307.0,
-   "shortage_mw": 0
-  },
-  {
-   "region": "Eastern",
-   "demand_mw": 21533.0,
-   "generation_mw": 21533.0,
-   "shortage_mw": 0
-  },
-  {
-   "region": "North-Eastern",
-   "demand_mw": 1729.0,
-   "generation_mw": 1729.0,
-   "shortage_mw": 0
-  }
- ],
+ "_regionalData": [],
  "_rldcData": [
   {
    "id": 2212,
@@ -1444,8 +308,8 @@
    "raw_html_length": 124664
   },
   {
-   "id": 2780,
-   "scraped_at": "2026-12-31T17:09:21.105347",
+   "id": 2784,
+   "scraped_at": "2027-01-01T10:19:35.176226",
    "rldc": "NRLDC",
    "region": "Northern",
    "freq_hz": 49.95,
@@ -1455,11 +319,11 @@
    "deficit_mw": null,
    "od_ug_mw": null,
    "vcm_mw": null,
-   "raw_html_length": 241673
+   "raw_html_length": 242486
   },
   {
-   "id": 2781,
-   "scraped_at": "2026-12-31T17:09:25.775868",
+   "id": 2785,
+   "scraped_at": "2027-01-01T10:20:03.336250",
    "rldc": "WRLDC",
    "region": "Western",
    "freq_hz": null,
@@ -1472,22 +336,22 @@
    "raw_html_length": 51280
   },
   {
-   "id": 2782,
-   "scraped_at": "2026-12-31T17:09:30.383784",
+   "id": 2786,
+   "scraped_at": "2027-01-01T10:20:11.585693",
    "rldc": "SRLDC",
    "region": "Southern",
-   "freq_hz": 49.99,
+   "freq_hz": null,
    "demand_mw": null,
    "generation_mw": null,
    "interchange_mw": null,
    "deficit_mw": null,
    "od_ug_mw": null,
    "vcm_mw": null,
-   "raw_html_length": 265996
+   "raw_html_length": 675
   },
   {
-   "id": 2783,
-   "scraped_at": "2026-12-31T17:09:37.071802",
+   "id": 2787,
+   "scraped_at": "2027-01-01T10:20:21.097341",
    "rldc": "ERLDC",
    "region": "Eastern",
    "freq_hz": null,
@@ -1500,230 +364,17 @@
    "raw_html_length": 29355
   }
  ],
- "_nationalTrend": [
-  {
-   "time": "00:01",
-   "demand_mw": 168994
-  },
-  {
-   "time": "00:13",
-   "demand_mw": 169386
-  },
-  {
-   "time": "00:25",
-   "demand_mw": 169114
-  },
-  {
-   "time": "00:37",
-   "demand_mw": 169161
-  },
-  {
-   "time": "00:47",
-   "demand_mw": 168275
-  },
-  {
-   "time": "00:57",
-   "demand_mw": 168838
-  },
-  {
-   "time": "01:09",
-   "demand_mw": 169210
-  },
-  {
-   "time": "01:19",
-   "demand_mw": 168884
-  },
-  {
-   "time": "01:31",
-   "demand_mw": 167900
-  },
-  {
-   "time": "01:43",
-   "demand_mw": 167129
-  },
-  {
-   "time": "01:55",
-   "demand_mw": 166220
-  },
-  {
-   "time": "02:07",
-   "demand_mw": 165276
-  },
-  {
-   "time": "02:19",
-   "demand_mw": 165545
-  },
-  {
-   "time": "02:31",
-   "demand_mw": 164764
-  },
-  {
-   "time": "02:43",
-   "demand_mw": 164715
-  },
-  {
-   "time": "02:55",
-   "demand_mw": 164693
-  },
-  {
-   "time": "03:07",
-   "demand_mw": 164076
-  },
-  {
-   "time": "03:19",
-   "demand_mw": 163922
-  },
-  {
-   "time": "03:31",
-   "demand_mw": 163734
-  },
-  {
-   "time": "03:43",
-   "demand_mw": 163843
-  },
-  {
-   "time": "03:55",
-   "demand_mw": 163372
-  },
-  {
-   "time": "04:07",
-   "demand_mw": 163330
-  },
-  {
-   "time": "04:19",
-   "demand_mw": 164978
-  },
-  {
-   "time": "04:31",
-   "demand_mw": 166311
-  },
-  {
-   "time": "04:43",
-   "demand_mw": 166670
-  },
-  {
-   "time": "04:53",
-   "demand_mw": 167981
-  },
-  {
-   "time": "05:05",
-   "demand_mw": 169684
-  },
-  {
-   "time": "05:17",
-   "demand_mw": 174255
-  },
-  {
-   "time": "05:29",
-   "demand_mw": 177964
-  },
-  {
-   "time": "05:41",
-   "demand_mw": 182011
-  },
-  {
-   "time": "05:53",
-   "demand_mw": 185137
-  },
-  {
-   "time": "06:05",
-   "demand_mw": 187140
-  },
-  {
-   "time": "06:17",
-   "demand_mw": 192941
-  },
-  {
-   "time": "06:29",
-   "demand_mw": 198032
-  },
-  {
-   "time": "06:41",
-   "demand_mw": 202601
-  },
-  {
-   "time": "06:53",
-   "demand_mw": 207905
-  },
-  {
-   "time": "07:05",
-   "demand_mw": 213524
-  },
-  {
-   "time": "07:17",
-   "demand_mw": 217991
-  },
-  {
-   "time": "07:29",
-   "demand_mw": 221528
-  },
-  {
-   "time": "07:41",
-   "demand_mw": 224653
-  },
-  {
-   "time": "07:53",
-   "demand_mw": 226869
-  },
-  {
-   "time": "08:05",
-   "demand_mw": 229124
-  },
-  {
-   "time": "08:17",
-   "demand_mw": 234529
-  },
-  {
-   "time": "08:29",
-   "demand_mw": 237786
-  },
-  {
-   "time": "08:41",
-   "demand_mw": 241155
-  },
-  {
-   "time": "08:53",
-   "demand_mw": 241904
-  },
-  {
-   "time": "09:03",
-   "demand_mw": 242333
-  },
-  {
-   "time": "09:15",
-   "demand_mw": 246838
-  },
-  {
-   "time": "09:27",
-   "demand_mw": 248773
-  },
-  {
-   "time": "09:39",
-   "demand_mw": 247688
-  },
-  {
-   "time": "09:51",
-   "demand_mw": 247270
-  },
-  {
-   "time": "10:01",
-   "demand_mw": 246189
-  },
-  {
-   "time": "10:09",
-   "demand_mw": 245115
-  }
- ],
+ "_nationalTrend": [],
  "_dbStats": {
   "iex_dam_summary": {
-   "count": 840,
+   "count": 842,
    "oldest": "2026-05-26T01:34:19.189684",
-   "newest": "2026-12-31T17:07:22.755548"
+   "newest": "2027-01-01T10:17:33.598875"
   },
   "iex_dam_blocks": {
-   "count": 633,
+   "count": 634,
    "oldest": "2026-05-26T01:34:19.189684",
-   "newest": "2026-12-31T17:07:22.755548"
+   "newest": "2027-01-01T10:17:33.598875"
   },
   "national_demand": {
    "count": 13,
@@ -1736,9 +387,9 @@
    "newest": null
   },
   "rldc_data": {
-   "count": 2783,
+   "count": 2787,
    "oldest": "2026-05-26T02:45:13.698456",
-   "newest": "2026-12-31T17:09:37.071802"
+   "newest": "2027-01-01T10:20:21.097341"
   },
   "rldc_state_drawal": {
    "count": 0,
@@ -1776,9 +427,9 @@
    "newest": null
   },
   "scrape_log": {
-   "count": 36138,
+   "count": 36195,
    "oldest": "2026-05-26T01:03:01.757282",
-   "newest": "2026-12-31T17:20:01.816407"
+   "newest": "2027-01-01T13:09:17.394149"
   }
  },
  "_sldcData": [
@@ -1873,8 +524,8 @@
    "raw_snippet": "\n \n \n \n Delhi SLDC \n \n \n \n \n STATE LOAD DESPATCH CENTRE, DELHI \ud83d\udd58 17:14:05 IST 31 December 2026 \u260e Control Room 011-23221091 An ISO 9001:2015 Organization Power System in Delhi \u25be Open Access \u25be Directory \u25be Energy Accounting \u25be Schedules \u25be Real Time Data Reports \u25be Related Links \u25be FAQ MENU \u2630 Power System in Delhi + Open Access + Directory + Energy Accounting + Schedules + Real Time Data Reports + Related Links + FAQ ABOUT US About Delhi SLDC Delhi State Load Despatch Centre (Delhi SLDC) is the apex bo"
   },
   {
-   "id": 13081,
-   "scraped_at": "2026-12-31T17:20:01.572474",
+   "id": 13082,
+   "scraped_at": "2026-12-31T17:21:58.377901",
    "sldc": "GOA_SLDC",
    "state": "Goa",
    "region": "Western",
@@ -2182,10 +833,6 @@
  "_futuresData": [],
  "_futuresTrend": [],
  "_peakNational": [
-  {
-   "date": "2025-11-26",
-   "peak_demand_mw": 210909.0
-  },
   {
    "date": "2025-11-27",
    "peak_demand_mw": 211663.0
@@ -3721,46 +2368,6 @@
  ],
  "_peakStates": [
   {
-   "date": "2026-12-01",
-   "state": "13,304MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_demand_mw": 13304.0
-  },
-  {
-   "date": "2026-12-01",
-   "state": "13,304MWSURPLUS POWERAT POWER EXCHANGE5.13\u20b9/UnitAVG MARKET CLEARING PRICE217GWDEMAND MET(CURRENT)218GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_demand_mw": 13304.0
-  },
-  {
-   "date": "2026-12-01",
-   "state": "Andhra Pradesh",
-   "peak_demand_mw": 11235.0
-  },
-  {
-   "date": "2026-12-01",
-   "state": "Delhi",
-   "peak_demand_mw": 2026.0
-  },
-  {
-   "date": "2026-12-01",
-   "state": "Karnataka",
-   "peak_demand_mw": 1597.0
-  },
-  {
-   "date": "2026-12-01",
-   "state": "Odisha",
-   "peak_demand_mw": 5381.64
-  },
-  {
-   "date": "2026-12-01",
-   "state": "Tamil Nadu",
-   "peak_demand_mw": 2026.0
-  },
-  {
-   "date": "2026-12-01",
-   "state": "Uttar Pradesh",
-   "peak_demand_mw": 32673.0
-  },
-  {
    "date": "2026-12-02",
    "state": "20,431MWSURPLUS POWERAT POWER EXCHANGE",
    "peak_demand_mw": 20431.0
@@ -4836,833 +3443,7 @@
    "peak_demand_mw": 32673.0
   }
  ],
- "_peakYearly": [
-  {
-   "state": "1,371MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 1371.0,
-   "date": "2026-10-27"
-  },
-  {
-   "state": "1,371MWSURPLUS POWERAT POWER EXCHANGE4.04\u20b9/UnitAVG MARKET CLEARING PRICE205GWDEMAND MET(CURRENT)207GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 1371.0,
-   "date": "2026-10-27"
-  },
-  {
-   "state": "1,481MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 1481.0,
-   "date": "2026-11-19"
-  },
-  {
-   "state": "1,481MWSURPLUS POWERAT POWER EXCHANGE3.75\u20b9/UnitAVG MARKET CLEARING PRICE226GWDEMAND MET(CURRENT)226GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 1481.0,
-   "date": "2026-11-19"
-  },
-  {
-   "state": "1,550MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 1550.0,
-   "date": "2026-10-28"
-  },
-  {
-   "state": "1,550MWSURPLUS POWERAT POWER EXCHANGE3.31\u20b9/UnitAVG MARKET CLEARING PRICE216GWDEMAND MET(CURRENT)220GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 1550.0,
-   "date": "2026-10-28"
-  },
-  {
-   "state": "1,658MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 1658.0,
-   "date": "2026-11-04"
-  },
-  {
-   "state": "1,658MWSURPLUS POWERAT POWER EXCHANGE5.22\u20b9/UnitAVG MARKET CLEARING PRICE209GWDEMAND MET(CURRENT)209GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 1658.0,
-   "date": "2026-11-04"
-  },
-  {
-   "state": "11,267MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 11267.0,
-   "date": "2026-12-25"
-  },
-  {
-   "state": "11,267MWSURPLUS POWERAT POWER EXCHANGE5.69\u20b9/UnitAVG MARKET CLEARING PRICE249GWDEMAND MET(CURRENT)243GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 11267.0,
-   "date": "2026-12-25"
-  },
-  {
-   "state": "11,663MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 11663.0,
-   "date": "2026-09-14"
-  },
-  {
-   "state": "11,663MWSURPLUS POWERAT POWER EXCHANGE7.61\u20b9/UnitAVG MARKET CLEARING PRICE244GWDEMAND MET(CURRENT)238GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 11663.0,
-   "date": "2026-09-14"
-  },
-  {
-   "state": "118MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 118.0,
-   "date": "2026-12-04"
-  },
-  {
-   "state": "118MWSURPLUS POWERAT POWER EXCHANGE4.95\u20b9/UnitAVG MARKET CLEARING PRICE214GWDEMAND MET(CURRENT)215GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 118.0,
-   "date": "2026-12-04"
-  },
-  {
-   "state": "118MWSURPLUS POWERAT POWER EXCHANGE5.56\u20b9/UnitAVG MARKET CLEARING PRICE214GWDEMAND MET(CURRENT)202GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 118.0,
-   "date": "2026-12-07"
-  },
-  {
-   "state": "118MWSURPLUS POWERAT POWER EXCHANGE5.89\u20b9/UnitAVG MARKET CLEARING PRICE217GWDEMAND MET(CURRENT)214GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 118.0,
-   "date": "2026-12-08"
-  },
-  {
-   "state": "118MWSURPLUS POWERAT POWER EXCHANGE5.89\u20b9/UnitAVG MARKET CLEARING PRICE222GWDEMAND MET(CURRENT)223GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 118.0,
-   "date": "2026-12-08"
-  },
-  {
-   "state": "119MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 119.0,
-   "date": "2026-12-04"
-  },
-  {
-   "state": "119MWSURPLUS POWERAT POWER EXCHANGE4.95\u20b9/UnitAVG MARKET CLEARING PRICE214GWDEMAND MET(CURRENT)214GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 119.0,
-   "date": "2026-12-04"
-  },
-  {
-   "state": "12,551MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 12551.0,
-   "date": "2026-09-14"
-  },
-  {
-   "state": "12,551MWSURPLUS POWERAT POWER EXCHANGE7.61\u20b9/UnitAVG MARKET CLEARING PRICE244GWDEMAND MET(CURRENT)238GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 12551.0,
-   "date": "2026-09-14"
-  },
-  {
-   "state": "120MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 120.0,
-   "date": "2026-09-16"
-  },
-  {
-   "state": "120MWSURPLUS POWERAT POWER EXCHANGE8.35\u20b9/UnitAVG MARKET CLEARING PRICE236GWDEMAND MET(CURRENT)233GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 120.0,
-   "date": "2026-09-16"
-  },
-  {
-   "state": "120MWSURPLUS POWERAT POWER EXCHANGE8.35\u20b9/UnitAVG MARKET CLEARING PRICE243GWDEMAND MET(CURRENT)241GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 120.0,
-   "date": "2026-09-16"
-  },
-  {
-   "state": "13,304MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 13304.0,
-   "date": "2026-12-01"
-  },
-  {
-   "state": "13,304MWSURPLUS POWERAT POWER EXCHANGE5.13\u20b9/UnitAVG MARKET CLEARING PRICE217GWDEMAND MET(CURRENT)218GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 13304.0,
-   "date": "2026-12-01"
-  },
-  {
-   "state": "13,675MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 13675.0,
-   "date": "2026-12-22"
-  },
-  {
-   "state": "13,675MWSURPLUS POWERAT POWER EXCHANGE6.77\u20b9/UnitAVG MARKET CLEARING PRICE236GWDEMAND MET(CURRENT)234GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 13675.0,
-   "date": "2026-12-22"
-  },
-  {
-   "state": "13,722MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 13722.0,
-   "date": "2026-09-11"
-  },
-  {
-   "state": "13,722MWSURPLUS POWERAT POWER EXCHANGE8.23\u20b9/UnitAVG MARKET CLEARING PRICE262GWDEMAND MET(CURRENT)262GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 13722.0,
-   "date": "2026-09-11"
-  },
-  {
-   "state": "16,531MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 16531.0,
-   "date": "2026-10-08"
-  },
-  {
-   "state": "16,531MWSURPLUS POWERAT POWER EXCHANGE8.03\u20b9/UnitAVG MARKET CLEARING PRICE246GWDEMAND MET(CURRENT)251GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[78.13%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 16531.0,
-   "date": "2026-10-08"
-  },
-  {
-   "state": "16,917MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 16917.0,
-   "date": "2026-09-18"
-  },
-  {
-   "state": "16,917MWSURPLUS POWERAT POWER EXCHANGE8.10\u20b9/UnitAVG MARKET CLEARING PRICE235GWDEMAND MET(CURRENT)239GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 16917.0,
-   "date": "2026-09-18"
-  },
-  {
-   "state": "16,955MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 16955.0,
-   "date": "2026-10-17"
-  },
-  {
-   "state": "16,955MWSURPLUS POWERAT POWER EXCHANGE8.04\u20b9/UnitAVG MARKET CLEARING PRICE239GWDEMAND MET(CURRENT)244GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[88.54%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 16955.0,
-   "date": "2026-10-17"
-  },
-  {
-   "state": "165MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 165.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "165MWSURPLUS POWERAT POWER EXCHANGE4.25\u20b9/UnitAVG MARKET CLEARING PRICE213GWDEMAND MET(CURRENT)214GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[93.75%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 165.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "18,088MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 18088.0,
-   "date": "2026-10-26"
-  },
-  {
-   "state": "18,088MWSURPLUS POWERAT POWER EXCHANGE4.45\u20b9/UnitAVG MARKET CLEARING PRICE223GWDEMAND MET(CURRENT)211GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 18088.0,
-   "date": "2026-10-26"
-  },
-  {
-   "state": "18,207MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 18207.0,
-   "date": "2026-10-26"
-  },
-  {
-   "state": "18,207MWSURPLUS POWERAT POWER EXCHANGE4.45\u20b9/UnitAVG MARKET CLEARING PRICE225GWDEMAND MET(CURRENT)216GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 18207.0,
-   "date": "2026-10-26"
-  },
-  {
-   "state": "19,841MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 19841.0,
-   "date": "2026-12-16"
-  },
-  {
-   "state": "19,841MWSURPLUS POWERAT POWER EXCHANGE5.90\u20b9/UnitAVG MARKET CLEARING PRICE229GWDEMAND MET(CURRENT)220GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 19841.0,
-   "date": "2026-12-16"
-  },
-  {
-   "state": "2,554MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 2554.0,
-   "date": "2026-12-18"
-  },
-  {
-   "state": "2,554MWSURPLUS POWERAT POWER EXCHANGE6.49\u20b9/UnitAVG MARKET CLEARING PRICE229GWDEMAND MET(CURRENT)229GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 2554.0,
-   "date": "2026-12-18"
-  },
-  {
-   "state": "2,745MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 2745.0,
-   "date": "2026-11-28"
-  },
-  {
-   "state": "2,745MWSURPLUS POWERAT POWER EXCHANGE5.13\u20b9/UnitAVG MARKET CLEARING PRICE223GWDEMAND MET(CURRENT)226GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 2745.0,
-   "date": "2026-11-28"
-  },
-  {
-   "state": "2,932MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 2932.0,
-   "date": "2026-12-16"
-  },
-  {
-   "state": "2,932MWSURPLUS POWERAT POWER EXCHANGE5.90\u20b9/UnitAVG MARKET CLEARING PRICE246GWDEMAND MET(CURRENT)243GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 2932.0,
-   "date": "2026-12-16"
-  },
-  {
-   "state": "20,431MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 20431.0,
-   "date": "2026-12-02"
-  },
-  {
-   "state": "20,431MWSURPLUS POWERAT POWER EXCHANGE5.05\u20b9/UnitAVG MARKET CLEARING PRICE229GWDEMAND MET(CURRENT)226GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 20431.0,
-   "date": "2026-12-02"
-  },
-  {
-   "state": "21,502MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 21502.0,
-   "date": "2026-12-29"
-  },
-  {
-   "state": "21,502MWSURPLUS POWERAT POWER EXCHANGE5.07\u20b9/UnitAVG MARKET CLEARING PRICE236GWDEMAND MET(CURRENT)235GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 21502.0,
-   "date": "2026-12-29"
-  },
-  {
-   "state": "22,183MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 22183.0,
-   "date": "2026-12-24"
-  },
-  {
-   "state": "22,183MWSURPLUS POWERAT POWER EXCHANGE6.62\u20b9/UnitAVG MARKET CLEARING PRICE223GWDEMAND MET(CURRENT)224GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 22183.0,
-   "date": "2026-12-24"
-  },
-  {
-   "state": "22,624MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 22624.0,
-   "date": "2026-12-13"
-  },
-  {
-   "state": "22,624MWSURPLUS POWERAT POWER EXCHANGE5.52\u20b9/UnitAVG MARKET CLEARING PRICE215GWDEMAND MET(CURRENT)226GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 22624.0,
-   "date": "2026-12-13"
-  },
-  {
-   "state": "23,345MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 23345.0,
-   "date": "2026-12-29"
-  },
-  {
-   "state": "23,345MWSURPLUS POWERAT POWER EXCHANGE5.07\u20b9/UnitAVG MARKET CLEARING PRICE235GWDEMAND MET(CURRENT)234GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 23345.0,
-   "date": "2026-12-29"
-  },
-  {
-   "state": "23,588MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 23588.0,
-   "date": "2026-12-14"
-  },
-  {
-   "state": "23,588MWSURPLUS POWERAT POWER EXCHANGE6.14\u20b9/UnitAVG MARKET CLEARING PRICE228GWDEMAND MET(CURRENT)217GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 23588.0,
-   "date": "2026-12-14"
-  },
-  {
-   "state": "23,775MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 23775.0,
-   "date": "2026-12-08"
-  },
-  {
-   "state": "23,775MWSURPLUS POWERAT POWER EXCHANGE5.89\u20b9/UnitAVG MARKET CLEARING PRICE220GWDEMAND MET(CURRENT)214GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 23775.0,
-   "date": "2026-12-08"
-  },
-  {
-   "state": "24,233MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 24233.0,
-   "date": "2026-10-19"
-  },
-  {
-   "state": "24,233MWSURPLUS POWERAT POWER EXCHANGE7.84\u20b9/UnitAVG MARKET CLEARING PRICE230GWDEMAND MET(CURRENT)225GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[83.33%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 24233.0,
-   "date": "2026-10-19"
-  },
-  {
-   "state": "24,628MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 24628.0,
-   "date": "2026-10-23"
-  },
-  {
-   "state": "24,628MWSURPLUS POWERAT POWER EXCHANGE6.74\u20b9/UnitAVG MARKET CLEARING PRICE227GWDEMAND MET(CURRENT)227GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[95.83%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 24628.0,
-   "date": "2026-10-23"
-  },
-  {
-   "state": "24,861MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 24861.0,
-   "date": "2026-10-14"
-  },
-  {
-   "state": "24,861MWSURPLUS POWERAT POWER EXCHANGE7.69\u20b9/UnitAVG MARKET CLEARING PRICE251GWDEMAND MET(CURRENT)249GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[98.96%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 24861.0,
-   "date": "2026-10-14"
-  },
-  {
-   "state": "25,512MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 25512.0,
-   "date": "2026-10-01"
-  },
-  {
-   "state": "25,512MWSURPLUS POWERAT POWER EXCHANGE7.43\u20b9/UnitAVG MARKET CLEARING PRICE238GWDEMAND MET(CURRENT)239GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[88.54%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 25512.0,
-   "date": "2026-10-01"
-  },
-  {
-   "state": "25,677MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 25677.0,
-   "date": "2026-10-05"
-  },
-  {
-   "state": "25,677MWSURPLUS POWERAT POWER EXCHANGE7.60\u20b9/UnitAVG MARKET CLEARING PRICE254GWDEMAND MET(CURRENT)238GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[76.04%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 25677.0,
-   "date": "2026-10-05"
-  },
-  {
-   "state": "26,009MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 26009.0,
-   "date": "2026-12-17"
-  },
-  {
-   "state": "26,009MWSURPLUS POWERAT POWER EXCHANGE6.04\u20b9/UnitAVG MARKET CLEARING PRICE223GWDEMAND MET(CURRENT)225GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 26009.0,
-   "date": "2026-12-17"
-  },
-  {
-   "state": "26,082MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 26082.0,
-   "date": "2026-11-27"
-  },
-  {
-   "state": "26,082MWSURPLUS POWERAT POWER EXCHANGE5.45\u20b9/UnitAVG MARKET CLEARING PRICE224GWDEMAND MET(CURRENT)219GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 26082.0,
-   "date": "2026-11-27"
-  },
-  {
-   "state": "26,245MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 26245.0,
-   "date": "2026-12-30"
-  },
-  {
-   "state": "26,245MWSURPLUS POWERAT POWER EXCHANGE4.57\u20b9/UnitAVG MARKET CLEARING PRICE236GWDEMAND MET(CURRENT)232GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 26245.0,
-   "date": "2026-12-30"
-  },
-  {
-   "state": "27,262MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 27262.0,
-   "date": "2026-10-02"
-  },
-  {
-   "state": "27,262MWSURPLUS POWERAT POWER EXCHANGE7.17\u20b9/UnitAVG MARKET CLEARING PRICE231GWDEMAND MET(CURRENT)240GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[92.71%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 27262.0,
-   "date": "2026-10-02"
-  },
-  {
-   "state": "27,962MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 27962.0,
-   "date": "2026-12-12"
-  },
-  {
-   "state": "27,962MWSURPLUS POWERAT POWER EXCHANGE6.27\u20b9/UnitAVG MARKET CLEARING PRICE225GWDEMAND MET(CURRENT)230GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 27962.0,
-   "date": "2026-12-12"
-  },
-  {
-   "state": "280MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 280.0,
-   "date": "2026-11-18"
-  },
-  {
-   "state": "280MWSURPLUS POWERAT POWER EXCHANGE3.73\u20b9/UnitAVG MARKET CLEARING PRICE226GWDEMAND MET(CURRENT)226GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 280.0,
-   "date": "2026-11-18"
-  },
-  {
-   "state": "29,259MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 29259.0,
-   "date": "2026-09-29"
-  },
-  {
-   "state": "29,259MWSURPLUS POWERAT POWER EXCHANGE7.45\u20b9/UnitAVG MARKET CLEARING PRICE233GWDEMAND MET(CURRENT)229GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[82.29%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 29259.0,
-   "date": "2026-09-29"
-  },
-  {
-   "state": "3,028MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 3028.0,
-   "date": "2026-11-11"
-  },
-  {
-   "state": "3,028MWSURPLUS POWERAT POWER EXCHANGE2.94\u20b9/UnitAVG MARKET CLEARING PRICE196GWDEMAND MET(CURRENT)188GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[95.83%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 3028.0,
-   "date": "2026-11-11"
-  },
-  {
-   "state": "3,630MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 3630.0,
-   "date": "2026-11-10"
-  },
-  {
-   "state": "3,630MWSURPLUS POWERAT POWER EXCHANGE2.70\u20b9/UnitAVG MARKET CLEARING PRICE188GWDEMAND MET(CURRENT)179GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 3630.0,
-   "date": "2026-11-10"
-  },
-  {
-   "state": "3,710MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 3710.0,
-   "date": "2026-12-10"
-  },
-  {
-   "state": "3,710MWSURPLUS POWERAT POWER EXCHANGE6.16\u20b9/UnitAVG MARKET CLEARING PRICE185GWDEMAND MET(CURRENT)184GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 3710.0,
-   "date": "2026-12-10"
-  },
-  {
-   "state": "3,947MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 3947.0,
-   "date": "2026-12-11"
-  },
-  {
-   "state": "3,947MWSURPLUS POWERAT POWER EXCHANGE6.25\u20b9/UnitAVG MARKET CLEARING PRICE227GWDEMAND MET(CURRENT)226GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 3947.0,
-   "date": "2026-12-11"
-  },
-  {
-   "state": "30,209MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 30209.0,
-   "date": "2026-11-25"
-  },
-  {
-   "state": "30,209MWSURPLUS POWERAT POWER EXCHANGE4.89\u20b9/UnitAVG MARKET CLEARING PRICE227GWDEMAND MET(CURRENT)223GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 30209.0,
-   "date": "2026-11-25"
-  },
-  {
-   "state": "30,282MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 30282.0,
-   "date": "2026-09-25"
-  },
-  {
-   "state": "30,282MWSURPLUS POWERAT POWER EXCHANGE5.68\u20b9/UnitAVG MARKET CLEARING PRICE222GWDEMAND MET(CURRENT)229GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 30282.0,
-   "date": "2026-09-25"
-  },
-  {
-   "state": "31,068MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 31068.0,
-   "date": "2026-11-06"
-  },
-  {
-   "state": "31,068MWSURPLUS POWERAT POWER EXCHANGE5.16\u20b9/UnitAVG MARKET CLEARING PRICE0GWDEMAND MET(CURRENT)217GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 31068.0,
-   "date": "2026-11-06"
-  },
-  {
-   "state": "32,518MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 32518.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "32,518MWSURPLUS POWERAT POWER EXCHANGE4.25\u20b9/UnitAVG MARKET CLEARING PRICE223GWDEMAND MET(CURRENT)223GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[93.75%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 32518.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "32,987MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 32987.0,
-   "date": "2026-11-02"
-  },
-  {
-   "state": "32,987MWSURPLUS POWERAT POWER EXCHANGE4.87\u20b9/UnitAVG MARKET CLEARING PRICE221GWDEMAND MET(CURRENT)210GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[98.96%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 32987.0,
-   "date": "2026-11-02"
-  },
-  {
-   "state": "33,591MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 33591.0,
-   "date": "2026-09-28"
-  },
-  {
-   "state": "33,591MWSURPLUS POWERAT POWER EXCHANGE5.44\u20b9/UnitAVG MARKET CLEARING PRICE231GWDEMAND MET(CURRENT)210GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[83.33%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 33591.0,
-   "date": "2026-09-28"
-  },
-  {
-   "state": "379MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 379.0,
-   "date": "2026-12-02"
-  },
-  {
-   "state": "379MWSURPLUS POWERAT POWER EXCHANGE5.05\u20b9/UnitAVG MARKET CLEARING PRICE218GWDEMAND MET(CURRENT)215GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 379.0,
-   "date": "2026-12-02"
-  },
-  {
-   "state": "393MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 393.0,
-   "date": "2026-11-02"
-  },
-  {
-   "state": "393MWSURPLUS POWERAT POWER EXCHANGE4.87\u20b9/UnitAVG MARKET CLEARING PRICE212GWDEMAND MET(CURRENT)0GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[98.96%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 393.0,
-   "date": "2026-11-02"
-  },
-  {
-   "state": "393MWSURPLUS POWERAT POWER EXCHANGE4.87\u20b9/UnitAVG MARKET CLEARING PRICE219GWDEMAND MET(CURRENT)203GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[98.96%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 393.0,
-   "date": "2026-11-02"
-  },
-  {
-   "state": "4,573MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 4573.0,
-   "date": "2026-12-21"
-  },
-  {
-   "state": "4,573MWSURPLUS POWERAT POWER EXCHANGE6.68\u20b9/UnitAVG MARKET CLEARING PRICE228GWDEMAND MET(CURRENT)216GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 4573.0,
-   "date": "2026-12-21"
-  },
-  {
-   "state": "4,666MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 4666.0,
-   "date": "2026-11-21"
-  },
-  {
-   "state": "4,666MWSURPLUS POWERAT POWER EXCHANGE3.77\u20b9/UnitAVG MARKET CLEARING PRICE185GWDEMAND MET(CURRENT)185GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 4666.0,
-   "date": "2026-11-21"
-  },
-  {
-   "state": "4,730MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 4730.0,
-   "date": "2026-12-23"
-  },
-  {
-   "state": "4,730MWSURPLUS POWERAT POWER EXCHANGE6.67\u20b9/UnitAVG MARKET CLEARING PRICE251GWDEMAND MET(CURRENT)250GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 4730.0,
-   "date": "2026-12-23"
-  },
-  {
-   "state": "4,967MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 4967.0,
-   "date": "2026-09-29"
-  },
-  {
-   "state": "4,967MWSURPLUS POWERAT POWER EXCHANGE7.45\u20b9/UnitAVG MARKET CLEARING PRICE243GWDEMAND MET(CURRENT)236GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[82.29%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 4967.0,
-   "date": "2026-09-29"
-  },
-  {
-   "state": "423MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 423.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "423MWSURPLUS POWERAT POWER EXCHANGE4.25\u20b9/UnitAVG MARKET CLEARING PRICE207GWDEMAND MET(CURRENT)207GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[93.75%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 423.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "43,177MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 43177.0,
-   "date": "2026-10-28"
-  },
-  {
-   "state": "43,177MWSURPLUS POWERAT POWER EXCHANGE3.31\u20b9/UnitAVG MARKET CLEARING PRICE219GWDEMAND MET(CURRENT)217GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 43177.0,
-   "date": "2026-10-28"
-  },
-  {
-   "state": "44,296MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 44296.0,
-   "date": "2026-10-28"
-  },
-  {
-   "state": "44,296MWSURPLUS POWERAT POWER EXCHANGE3.31\u20b9/UnitAVG MARKET CLEARING PRICE216GWDEMAND MET(CURRENT)215GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 44296.0,
-   "date": "2026-10-28"
-  },
-  {
-   "state": "459MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 459.0,
-   "date": "2026-09-28"
-  },
-  {
-   "state": "459MWSURPLUS POWERAT POWER EXCHANGE5.44\u20b9/UnitAVG MARKET CLEARING PRICE227GWDEMAND MET(CURRENT)213GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[83.33%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 459.0,
-   "date": "2026-09-28"
-  },
-  {
-   "state": "46,419MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 46419.0,
-   "date": "2026-11-10"
-  },
-  {
-   "state": "46,419MWSURPLUS POWERAT POWER EXCHANGE2.70\u20b9/UnitAVG MARKET CLEARING PRICE187GWDEMAND MET(CURRENT)178GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 46419.0,
-   "date": "2026-11-10"
-  },
-  {
-   "state": "467MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 467.0,
-   "date": "2026-10-29"
-  },
-  {
-   "state": "467MWSURPLUS POWERAT POWER EXCHANGE4.04\u20b9/UnitAVG MARKET CLEARING PRICE217GWDEMAND MET(CURRENT)217GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 467.0,
-   "date": "2026-10-29"
-  },
-  {
-   "state": "492MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 492.0,
-   "date": "2026-10-29"
-  },
-  {
-   "state": "492MWSURPLUS POWERAT POWER EXCHANGE4.04\u20b9/UnitAVG MARKET CLEARING PRICE207GWDEMAND MET(CURRENT)211GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 492.0,
-   "date": "2026-10-29"
-  },
-  {
-   "state": "495MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 495.0,
-   "date": "2026-12-31"
-  },
-  {
-   "state": "495MWSURPLUS POWERAT POWER EXCHANGE4.80\u20b9/UnitAVG MARKET CLEARING PRICE222GWDEMAND MET(CURRENT)219GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 495.0,
-   "date": "2026-12-31"
-  },
-  {
-   "state": "5,091MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 5091.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "5,091MWSURPLUS POWERAT POWER EXCHANGE4.54\u20b9/UnitAVG MARKET CLEARING PRICE179GWDEMAND MET(CURRENT)170GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 5091.0,
-   "date": "2026-11-24"
-  },
-  {
-   "state": "5,171MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 5171.0,
-   "date": "2026-10-01"
-  },
-  {
-   "state": "5,171MWSURPLUS POWERAT POWER EXCHANGE7.43\u20b9/UnitAVG MARKET CLEARING PRICE222GWDEMAND MET(CURRENT)224GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[88.54%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 5171.0,
-   "date": "2026-10-01"
-  },
-  {
-   "state": "533MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 533.0,
-   "date": "2026-10-08"
-  },
-  {
-   "state": "533MWSURPLUS POWERAT POWER EXCHANGE8.03\u20b9/UnitAVG MARKET CLEARING PRICE251GWDEMAND MET(CURRENT)236GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[78.13%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 533.0,
-   "date": "2026-10-08"
-  },
-  {
-   "state": "550MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 550.0,
-   "date": "2026-10-22"
-  },
-  {
-   "state": "550MWSURPLUS POWERAT POWER EXCHANGE6.90\u20b9/UnitAVG MARKET CLEARING PRICE232GWDEMAND MET(CURRENT)227GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[86.46%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 550.0,
-   "date": "2026-10-22"
-  },
-  {
-   "state": "7,045MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 7045.0,
-   "date": "2026-09-24"
-  },
-  {
-   "state": "7,045MWSURPLUS POWERAT POWER EXCHANGE7.44\u20b9/UnitAVG MARKET CLEARING PRICE222GWDEMAND MET(CURRENT)232GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 7045.0,
-   "date": "2026-09-24"
-  },
-  {
-   "state": "7,411MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 7411.0,
-   "date": "2026-12-15"
-  },
-  {
-   "state": "7,411MWSURPLUS POWERAT POWER EXCHANGE6.02\u20b9/UnitAVG MARKET CLEARING PRICE223GWDEMAND MET(CURRENT)224GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 7411.0,
-   "date": "2026-12-15"
-  },
-  {
-   "state": "8,507MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 8507.0,
-   "date": "2026-11-10"
-  },
-  {
-   "state": "8,507MWSURPLUS POWERAT POWER EXCHANGE2.70\u20b9/UnitAVG MARKET CLEARING PRICE162GWDEMAND MET(CURRENT)157GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 8507.0,
-   "date": "2026-11-10"
-  },
-  {
-   "state": "8,621MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 8621.0,
-   "date": "2026-12-09"
-  },
-  {
-   "state": "8,621MWSURPLUS POWERAT POWER EXCHANGE6.30\u20b9/UnitAVG MARKET CLEARING PRICE227GWDEMAND MET(CURRENT)225GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 8621.0,
-   "date": "2026-12-09"
-  },
-  {
-   "state": "824MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 824.0,
-   "date": "2026-12-09"
-  },
-  {
-   "state": "824MWSURPLUS POWERAT POWER EXCHANGE6.30\u20b9/UnitAVG MARKET CLEARING PRICE237GWDEMAND MET(CURRENT)236GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 824.0,
-   "date": "2026-12-09"
-  },
-  {
-   "state": "901MWSURPLUS POWERAT POWER EXCHANGE",
-   "peak_mw": 901.0,
-   "date": "2026-11-16"
-  },
-  {
-   "state": "901MWSURPLUS POWERAT POWER EXCHANGE4.03\u20b9/UnitAVG MARKET CLEARING PRICE198GWDEMAND MET(CURRENT)185GWDEMAND MET(YESTERDAY)DURING PEAK943MW[0.50%]ENERGY45MU[1.00%]SHORTAGE FORYESTERDAY[100.00%]% OF TIMEUNCONSTRAINED PRICE",
-   "peak_mw": 901.0,
-   "date": "2026-11-16"
-  },
-  {
-   "state": "Andhra Pradesh",
-   "peak_mw": 11383.0,
-   "date": "2026-12-04"
-  },
-  {
-   "state": "Delhi",
-   "peak_mw": 8748.0,
-   "date": "2026-07-26"
-  },
-  {
-   "state": "Karnataka",
-   "peak_mw": 16491.0,
-   "date": "2026-12-17"
-  },
-  {
-   "state": "Maharashtra",
-   "peak_mw": 1752.0,
-   "date": "2026-05-31"
-  },
-  {
-   "state": "Odisha",
-   "peak_mw": 7570.46,
-   "date": "2026-06-04"
-  },
-  {
-   "state": "Punjab",
-   "peak_mw": 11538.0,
-   "date": "2026-09-11"
-  },
-  {
-   "state": "Tamil Nadu",
-   "peak_mw": 2026.0,
-   "date": "2026-09-07"
-  },
-  {
-   "state": "Uttar Pradesh",
-   "peak_mw": 32673.0,
-   "date": "2026-07-26"
-  }
- ],
+ "_peakYearly": [],
  "_peakAllTime": {
   "national_all_time": {
    "peak_mw": 250280.0,
@@ -6953,22 +4734,29 @@
   ],
   "current_fy": "2026-27",
   "fy_series_source": "Ministry of Power - \"Power Sector at a Glance, ALL INDIA\"",
-  "fy_series_fetched": "2026-12-31T17:30:01.234291+05:30"
+  "fy_series_fetched": "2027-01-01T13:12:23.692151+05:30"
  },
  "_curtailment": [],
  "_reCapacity": {
-  "total_re_mw": 256507.17,
-  "large_hydro_mw": 52314.66,
-  "solar_mw": null,
-  "wind_mw": null,
-  "small_hydro_mw": null,
-  "as_of": "30-Dec-2026",
-  "source": "NPP / CEA installed capacity",
-  "note": "RES excludes large hydro. NPP does not publish the solar/wind split, so those are left blank."
+  "solar_mw": 164594.75455,
+  "wind_mw": 58136.88999999999,
+  "small_hydro_mw": 5181.76,
+  "large_hydro_mw": 52064.66,
+  "biomass_mw": 10869.17,
+  "waste_to_energy_mw": 878.4,
+  "total_re_mw": 239660.97454999998,
+  "nuclear_mw": 8780.0,
+  "coal_mw": 224157.5,
+  "lignite_mw": 6620.0,
+  "gas_mw": 20122.419,
+  "diesel_mw": 589.204,
+  "split_source": "CEA monthly Installed Capacity report",
+  "split_month": "2026-07",
+  "note": "RES excludes large hydro. Solar/wind split from the CEA Installed Capacity report, 2026-07."
  },
  "_storageData": {
   "status": "ok",
-  "ts": "2026-12-31T17:20:05.596407",
+  "ts": "2027-01-01T13:09:24.581126",
   "latest_dispatch": [
    {
     "id": 210,
@@ -6987,13 +4775,6 @@
    }
   ],
   "dispatch_trend": [
-   {
-    "day": "2026-12-01",
-    "type": "Combined",
-    "avg_dispatch": 2965.5,
-    "avg_dis": 2965.5,
-    "avg_chg": 0.0
-   },
    {
     "day": "2026-12-02",
     "type": "Combined",
@@ -7317,7 +5098,7 @@
   "status": "ok",
   "state": "Goa",
   "region": "Western",
-  "ts": "2026-12-31T17:20:05.610807",
+  "ts": "2027-01-01T13:09:24.594921",
   "demand_mw": null,
   "generation_mw": null,
   "freq_hz": null,
@@ -7326,12 +5107,6 @@
   "deficit_mw": null,
   "peak_trend": [],
   "demand_trend": [
-   {
-    "date": "2026-12-01",
-    "avg_mw": null,
-    "peak_mw": null,
-    "freq": null
-   },
    {
     "date": "2026-12-02",
     "avg_mw": null,
@@ -7709,13 +5484,6 @@
  "_goaHistory": {
   "sldc_trend": [
    {
-    "day": "2026-12-01",
-    "avg_dem": null,
-    "max_dem": null,
-    "avg_freq": null,
-    "avg_gen": null
-   },
-   {
     "day": "2026-12-02",
     "avg_dem": null,
     "max_dem": null,
@@ -7910,20 +5678,20 @@
  },
  "_monthlyVolume": {
   "labels": [
-   "2026-07",
    "2026-08",
    "2026-09",
    "2026-10",
    "2026-11",
-   "2026-12"
+   "2026-12",
+   "2027-01"
   ],
   "dam": [
-   null,
    null,
    268.4,
    345.7,
    477.9,
-   358.9
+   360.5,
+   null
   ],
   "rtm": [
    null,
@@ -7939,9 +5707,9 @@
   {
    "metric": "iex_mcp",
    "source": "iexindia.com",
-   "status": "ok",
-   "value": 4799.88,
-   "note": "96 blocks"
+   "status": "error",
+   "value": null,
+   "note": "HTTPSConnectionPool(host='www.iexindia.com', port=443): Max retries exceeded with url: /market-data/day-ahead-market/market-snapshot (Caused by NameResolutionError(\"HTTPSConnection(host='www.iexindia.com', port=443): Failed to resolve 'www.iexindia.com' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
    "metric": "national_demand",
@@ -7951,1191 +5719,9 @@
    "note": "already present"
   }
  ],
- "_fallbackRanAt": "2026-12-31T17:22:54.814317",
- "_genTrend": {
-  "times": [
-   "00:01",
-   "00:13",
-   "00:25",
-   "00:37",
-   "00:47",
-   "00:57",
-   "01:09",
-   "01:19",
-   "01:31",
-   "01:43",
-   "01:55",
-   "02:07",
-   "02:19",
-   "02:31",
-   "02:43",
-   "02:55",
-   "03:03",
-   "03:15",
-   "03:27",
-   "03:39",
-   "03:51",
-   "04:03",
-   "04:15",
-   "04:27",
-   "04:39",
-   "04:51",
-   "05:03",
-   "05:11",
-   "05:23",
-   "05:35",
-   "05:47",
-   "05:59",
-   "06:11",
-   "06:23",
-   "06:35",
-   "06:47",
-   "06:59",
-   "07:11",
-   "07:23",
-   "07:35",
-   "07:47",
-   "07:59",
-   "08:11",
-   "08:23",
-   "08:35",
-   "08:47",
-   "08:57",
-   "09:09",
-   "09:21",
-   "09:33",
-   "09:45",
-   "09:57",
-   "10:07",
-   "10:09"
-  ],
-  "series": {
-   "Thermal": [
-    134438,
-    135889,
-    135989,
-    136602,
-    136472,
-    137198,
-    137310,
-    137049,
-    136521,
-    135913,
-    135064,
-    134251,
-    134118,
-    133615,
-    133848,
-    133717,
-    133146,
-    133423,
-    132754,
-    132680,
-    132541,
-    132172,
-    134543,
-    135813,
-    135637,
-    136856,
-    138398,
-    141132,
-    144716,
-    146891,
-    149392,
-    151656,
-    152221,
-    157011,
-    160656,
-    164457,
-    166857,
-    165917,
-    166519,
-    165976,
-    164497,
-    163073,
-    164123,
-    162785,
-    161952,
-    160849,
-    158783,
-    160722,
-    160535,
-    156934,
-    155404,
-    151023,
-    147602,
-    147524
-   ],
-   "Nuclear": [
-    6538,
-    6537,
-    6540,
-    6544,
-    6545,
-    6548,
-    6537,
-    6532,
-    6529,
-    6532,
-    6548,
-    6546,
-    6541,
-    6540,
-    6551,
-    6544,
-    6555,
-    6552,
-    6555,
-    6557,
-    6557,
-    6569,
-    6557,
-    6554,
-    6563,
-    6566,
-    6567,
-    6565,
-    6558,
-    6564,
-    6563,
-    6558,
-    6559,
-    6562,
-    6565,
-    6551,
-    6550,
-    6562,
-    6560,
-    6558,
-    6558,
-    6547,
-    6537,
-    6544,
-    6555,
-    6551,
-    6543,
-    6531,
-    6538,
-    6546,
-    6531,
-    6515,
-    6498,
-    6501
-   ],
-   "Gas": [
-    1555,
-    1549,
-    1550,
-    1556,
-    1561,
-    1550,
-    1569,
-    1549,
-    1557,
-    1561,
-    1570,
-    1579,
-    1592,
-    1573,
-    1592,
-    1590,
-    1592,
-    1644,
-    1635,
-    1647,
-    1650,
-    1640,
-    1632,
-    1628,
-    1630,
-    1640,
-    1641,
-    null,
-    1640,
-    1641,
-    1707,
-    1702,
-    1707,
-    1731,
-    1738,
-    1729,
-    1738,
-    1761,
-    1744,
-    1727,
-    1714,
-    1688,
-    1663,
-    1701,
-    1719,
-    1705,
-    1705,
-    1669,
-    1648,
-    1630,
-    1582,
-    1594,
-    1589,
-    1594
-   ],
-   "Wind": [
-    20987,
-    20916,
-    20785,
-    20067,
-    19586,
-    19300,
-    19287,
-    19176,
-    19015,
-    18904,
-    18667,
-    18573,
-    18473,
-    18260,
-    18275,
-    18400,
-    18431,
-    18469,
-    18473,
-    18335,
-    18043,
-    17846,
-    17830,
-    17904,
-    18036,
-    18166,
-    18054,
-    17998,
-    17901,
-    18291,
-    18507,
-    18354,
-    18297,
-    18068,
-    17801,
-    17745,
-    17686,
-    17579,
-    17667,
-    17688,
-    17831,
-    17553,
-    17337,
-    17019,
-    16761,
-    16698,
-    16218,
-    16022,
-    15485,
-    14697,
-    13747,
-    12945,
-    12253,
-    12089
-   ],
-   "Solar": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    137,
-    174,
-    176,
-    242,
-    251,
-    253,
-    256,
-    600,
-    654,
-    680,
-    763,
-    1147,
-    2063,
-    3215,
-    5217,
-    8143,
-    12076,
-    17096,
-    24859,
-    30388,
-    35713,
-    40986,
-    46690,
-    52074,
-    58921,
-    63938,
-    69213,
-    72557,
-    73086
-   ],
-   "Hydro": [
-    5788,
-    5721,
-    5747,
-    5695,
-    5694,
-    5705,
-    5803,
-    5795,
-    5794,
-    5835,
-    5795,
-    5736,
-    6088,
-    6082,
-    5836,
-    5824,
-    5744,
-    5682,
-    5681,
-    5592,
-    5573,
-    5598,
-    5354,
-    5344,
-    5426,
-    5450,
-    5546,
-    null,
-    5703,
-    6025,
-    6483,
-    6399,
-    6950,
-    7687,
-    8645,
-    10026,
-    11765,
-    13703,
-    16530,
-    17380,
-    17794,
-    18002,
-    17549,
-    15032,
-    13326,
-    12261,
-    11597,
-    10251,
-    9415,
-    7996,
-    6555,
-    6063,
-    6065,
-    5972
-   ]
-  },
-  "source": "NPP real-time chart API",
-  "as_of": "2027-01-01T10:09:32+05:30"
- },
- "vidyut_pravah": {
-  "status": "ok",
-  "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-  "source": "https://vidyutpravah.in/state-data/{slug}",
-  "states": [
-   {
-    "state": "Andhra Pradesh",
-    "region": "Southern",
-    "demand_mw": 12864.0,
-    "met_mw": 12864.0,
-    "demand_yesterday_mw": 3942.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Assam",
-    "region": "North-Eastern",
-    "demand_mw": 1143.0,
-    "met_mw": 1143.0,
-    "demand_yesterday_mw": 1139.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Bihar",
-    "region": "Eastern",
-    "demand_mw": 6790.0,
-    "met_mw": 6790.0,
-    "demand_yesterday_mw": 5778.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0.9,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Chhattisgarh",
-    "region": "Western",
-    "demand_mw": 4611.0,
-    "met_mw": 4611.0,
-    "demand_yesterday_mw": 4825.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Delhi",
-    "region": "Northern",
-    "demand_mw": 5621.0,
-    "met_mw": 5621.0,
-    "demand_yesterday_mw": 4886.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Goa",
-    "region": "Western",
-    "demand_mw": 567.0,
-    "met_mw": 567.0,
-    "demand_yesterday_mw": 634.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Gujarat",
-    "region": "Western",
-    "demand_mw": 25196.0,
-    "met_mw": 25196.0,
-    "demand_yesterday_mw": 26225.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Haryana",
-    "region": "Northern",
-    "demand_mw": 9232.0,
-    "met_mw": 9232.0,
-    "demand_yesterday_mw": 9548.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 12.6,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Himachal Pradesh",
-    "region": "Northern",
-    "demand_mw": 2181.0,
-    "met_mw": 2181.0,
-    "demand_yesterday_mw": 2129.0,
-    "shortage_mw": 14.0,
-    "shortage_pct": 0.64,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Jammu & Kashmir",
-    "region": "Northern",
-    "demand_mw": 3147.0,
-    "met_mw": 3147.0,
-    "demand_yesterday_mw": 3105.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 5.3,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Jharkhand",
-    "region": "Eastern",
-    "demand_mw": 2199.0,
-    "met_mw": 2199.0,
-    "demand_yesterday_mw": 2048.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0.8,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Karnataka",
-    "region": "Southern",
-    "demand_mw": 16165.0,
-    "met_mw": 16165.0,
-    "demand_yesterday_mw": 16702.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Kerala",
-    "region": "Southern",
-    "demand_mw": 2917.0,
-    "met_mw": 2917.0,
-    "demand_yesterday_mw": 3358.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Madhya Pradesh",
-    "region": "Western",
-    "demand_mw": 20579.0,
-    "met_mw": 20579.0,
-    "demand_yesterday_mw": 20337.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 8.9,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Maharashtra",
-    "region": "Western",
-    "demand_mw": 26482.0,
-    "met_mw": 26482.0,
-    "demand_yesterday_mw": 28430.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Manipur",
-    "region": "North-Eastern",
-    "demand_mw": 217.0,
-    "met_mw": 217.0,
-    "demand_yesterday_mw": 217.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0.1,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Meghalaya",
-    "region": "North-Eastern",
-    "demand_mw": 275.0,
-    "met_mw": 275.0,
-    "demand_yesterday_mw": 279.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Mizoram",
-    "region": "North-Eastern",
-    "demand_mw": 94.0,
-    "met_mw": 94.0,
-    "demand_yesterday_mw": 114.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Odisha",
-    "region": "Eastern",
-    "demand_mw": 5114.0,
-    "met_mw": 5114.0,
-    "demand_yesterday_mw": 5243.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 1.0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Punjab",
-    "region": "Northern",
-    "demand_mw": 9379.0,
-    "met_mw": 9379.0,
-    "demand_yesterday_mw": 9384.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 5.5,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Rajasthan",
-    "region": "Northern",
-    "demand_mw": 17602.0,
-    "met_mw": 17602.0,
-    "demand_yesterday_mw": 18493.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Sikkim",
-    "region": "Eastern",
-    "demand_mw": 89.0,
-    "met_mw": 89.0,
-    "demand_yesterday_mw": 105.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Uttar Pradesh",
-    "region": "Northern",
-    "demand_mw": 22299.0,
-    "met_mw": 22299.0,
-    "demand_yesterday_mw": 20467.0,
-    "shortage_mw": 850.0,
-    "shortage_pct": 3.81,
-    "energy_shortage_mu": 9.8,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Uttarakhand",
-    "region": "Northern",
-    "demand_mw": 2371.0,
-    "met_mw": 2371.0,
-    "demand_yesterday_mw": 2205.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0.1,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "West Bengal",
-    "region": "Eastern",
-    "demand_mw": 7341.0,
-    "met_mw": 7341.0,
-    "demand_yesterday_mw": 7699.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Chandigarh",
-    "region": "Northern",
-    "demand_mw": 266.0,
-    "met_mw": 266.0,
-    "demand_yesterday_mw": 251.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   },
-   {
-    "state": "Puducherry",
-    "region": "Southern",
-    "demand_mw": 361.0,
-    "met_mw": 361.0,
-    "demand_yesterday_mw": 404.0,
-    "shortage_mw": 0,
-    "shortage_pct": 0.0,
-    "energy_shortage_mu": 0,
-    "source": "Vidyut PRAVAH",
-    "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-    "date": "2027-01-01"
-   }
-  ]
- },
- "_rtmData": [
-  {
-   "slot": "00:00-00:15",
-   "rtm_price": 3.28,
-   "rtm_mcp_rs_mwh": 3280.39,
-   "mcv_mw": 8801.9
-  },
-  {
-   "slot": "00:15-00:30",
-   "rtm_price": 3.319,
-   "rtm_mcp_rs_mwh": 3318.66,
-   "mcv_mw": 8679.07
-  },
-  {
-   "slot": "00:30-00:45",
-   "rtm_price": 3.37,
-   "rtm_mcp_rs_mwh": 3369.89,
-   "mcv_mw": 8559.0
-  },
-  {
-   "slot": "00:45-01:00",
-   "rtm_price": 3.428,
-   "rtm_mcp_rs_mwh": 3427.75,
-   "mcv_mw": 9141.3
-  },
-  {
-   "slot": "01:00-01:15",
-   "rtm_price": 3.079,
-   "rtm_mcp_rs_mwh": 3079.42,
-   "mcv_mw": 8776.07
-  },
-  {
-   "slot": "01:15-01:30",
-   "rtm_price": 2.964,
-   "rtm_mcp_rs_mwh": 2963.85,
-   "mcv_mw": 8832.33
-  },
-  {
-   "slot": "01:30-01:45",
-   "rtm_price": 3.0,
-   "rtm_mcp_rs_mwh": 3000.27,
-   "mcv_mw": 9619.63
-  },
-  {
-   "slot": "01:45-02:00",
-   "rtm_price": 2.742,
-   "rtm_mcp_rs_mwh": 2741.68,
-   "mcv_mw": 9897.53
-  },
-  {
-   "slot": "02:00-02:15",
-   "rtm_price": 2.631,
-   "rtm_mcp_rs_mwh": 2630.68,
-   "mcv_mw": 9505.24
-  },
-  {
-   "slot": "02:15-02:30",
-   "rtm_price": 2.661,
-   "rtm_mcp_rs_mwh": 2660.76,
-   "mcv_mw": 9175.64
-  },
-  {
-   "slot": "02:30-02:45",
-   "rtm_price": 2.811,
-   "rtm_mcp_rs_mwh": 2810.91,
-   "mcv_mw": 9458.47
-  },
-  {
-   "slot": "02:45-03:00",
-   "rtm_price": 2.81,
-   "rtm_mcp_rs_mwh": 2810.05,
-   "mcv_mw": 9577.5
-  },
-  {
-   "slot": "03:00-03:15",
-   "rtm_price": 2.78,
-   "rtm_mcp_rs_mwh": 2780.42,
-   "mcv_mw": 9516.3
-  },
-  {
-   "slot": "03:15-03:30",
-   "rtm_price": 2.729,
-   "rtm_mcp_rs_mwh": 2728.53,
-   "mcv_mw": 9579.4
-  },
-  {
-   "slot": "03:30-03:45",
-   "rtm_price": 2.81,
-   "rtm_mcp_rs_mwh": 2810.4,
-   "mcv_mw": 9799.43
-  },
-  {
-   "slot": "03:45-04:00",
-   "rtm_price": 2.811,
-   "rtm_mcp_rs_mwh": 2810.55,
-   "mcv_mw": 9714.32
-  },
-  {
-   "slot": "04:00-04:15",
-   "rtm_price": 2.55,
-   "rtm_mcp_rs_mwh": 2550.33,
-   "mcv_mw": 9381.31
-  },
-  {
-   "slot": "04:15-04:30",
-   "rtm_price": 2.77,
-   "rtm_mcp_rs_mwh": 2770.32,
-   "mcv_mw": 8819.7
-  },
-  {
-   "slot": "04:30-04:45",
-   "rtm_price": 2.751,
-   "rtm_mcp_rs_mwh": 2750.76,
-   "mcv_mw": 7755.69
-  },
-  {
-   "slot": "04:45-05:00",
-   "rtm_price": 2.9,
-   "rtm_mcp_rs_mwh": 2900.02,
-   "mcv_mw": 7542.78
-  },
-  {
-   "slot": "05:00-05:15",
-   "rtm_price": 2.91,
-   "rtm_mcp_rs_mwh": 2909.92,
-   "mcv_mw": 7803.6
-  },
-  {
-   "slot": "05:15-05:30",
-   "rtm_price": 3.25,
-   "rtm_mcp_rs_mwh": 3250.44,
-   "mcv_mw": 7533.68
-  },
-  {
-   "slot": "05:30-05:45",
-   "rtm_price": 3.061,
-   "rtm_mcp_rs_mwh": 3060.97,
-   "mcv_mw": 7064.42
-  },
-  {
-   "slot": "05:45-06:00",
-   "rtm_price": 3.22,
-   "rtm_mcp_rs_mwh": 3220.09,
-   "mcv_mw": 7031.78
-  },
-  {
-   "slot": "06:00-06:15",
-   "rtm_price": 2.709,
-   "rtm_mcp_rs_mwh": 2709.21,
-   "mcv_mw": 7073.3
-  },
-  {
-   "slot": "06:15-06:30",
-   "rtm_price": 3.451,
-   "rtm_mcp_rs_mwh": 3450.67,
-   "mcv_mw": 6742.82
-  },
-  {
-   "slot": "06:30-06:45",
-   "rtm_price": 4.37,
-   "rtm_mcp_rs_mwh": 4370.34,
-   "mcv_mw": 7375.11
-  },
-  {
-   "slot": "06:45-07:00",
-   "rtm_price": 6.329,
-   "rtm_mcp_rs_mwh": 6329.02,
-   "mcv_mw": 8030.4
-  },
-  {
-   "slot": "07:00-07:15",
-   "rtm_price": 4.852,
-   "rtm_mcp_rs_mwh": 4851.54,
-   "mcv_mw": 5893.6
-  },
-  {
-   "slot": "07:15-07:30",
-   "rtm_price": 4.851,
-   "rtm_mcp_rs_mwh": 4851.4,
-   "mcv_mw": 5941.1
-  },
-  {
-   "slot": "07:30-07:45",
-   "rtm_price": 4.501,
-   "rtm_mcp_rs_mwh": 4500.7,
-   "mcv_mw": 6243.76
-  },
-  {
-   "slot": "07:45-08:00",
-   "rtm_price": 4.184,
-   "rtm_mcp_rs_mwh": 4184.05,
-   "mcv_mw": 7703.2
-  },
-  {
-   "slot": "08:00-08:15",
-   "rtm_price": 4.992,
-   "rtm_mcp_rs_mwh": 4992.01,
-   "mcv_mw": 7057.5
-  },
-  {
-   "slot": "08:15-08:30",
-   "rtm_price": 6.95,
-   "rtm_mcp_rs_mwh": 6950.08,
-   "mcv_mw": 7882.78
-  },
-  {
-   "slot": "08:30-08:45",
-   "rtm_price": 6.001,
-   "rtm_mcp_rs_mwh": 6000.56,
-   "mcv_mw": 7814.92
-  },
-  {
-   "slot": "08:45-09:00",
-   "rtm_price": 4.54,
-   "rtm_mcp_rs_mwh": 4540.32,
-   "mcv_mw": 7418.2
-  },
-  {
-   "slot": "09:00-09:15",
-   "rtm_price": 4.59,
-   "rtm_mcp_rs_mwh": 4590.13,
-   "mcv_mw": 8184.2
-  },
-  {
-   "slot": "09:15-09:30",
-   "rtm_price": 3.896,
-   "rtm_mcp_rs_mwh": 3896.06,
-   "mcv_mw": 7937.4
-  },
-  {
-   "slot": "09:30-09:45",
-   "rtm_price": 3.473,
-   "rtm_mcp_rs_mwh": 3473.44,
-   "mcv_mw": 9051.4
-  },
-  {
-   "slot": "09:45-10:00",
-   "rtm_price": 2.538,
-   "rtm_mcp_rs_mwh": 2538.0,
-   "mcv_mw": 9775.9
-  },
-  {
-   "slot": "10:00-10:15",
-   "rtm_price": 2.421,
-   "rtm_mcp_rs_mwh": 2420.97,
-   "mcv_mw": 11379.6
-  },
-  {
-   "slot": "10:15-10:30",
-   "rtm_price": 2.401,
-   "rtm_mcp_rs_mwh": 2400.51,
-   "mcv_mw": 11022.8
-  },
-  {
-   "slot": "10:30-10:45",
-   "rtm_price": 2.421,
-   "rtm_mcp_rs_mwh": 2420.66,
-   "mcv_mw": 11987.07
-  },
-  {
-   "slot": "10:45-11:00",
-   "rtm_price": 2.551,
-   "rtm_mcp_rs_mwh": 2550.67,
-   "mcv_mw": 12501.13
-  },
-  {
-   "slot": "11:00-11:15",
-   "rtm_price": 2.313,
-   "rtm_mcp_rs_mwh": 2312.77,
-   "mcv_mw": 11966.67
-  },
-  {
-   "slot": "11:15-11:30",
-   "rtm_price": 2.019,
-   "rtm_mcp_rs_mwh": 2019.44,
-   "mcv_mw": 11002.1
-  }
- ],
- "iex_rtm": {
-  "status": "ok",
-  "date": "01-01-2027",
-  "scraped_at": "2027-01-01T10:17:15.796358+05:30",
-  "mcp": 3.41,
-  "mcp_rs_mwh": 3412.82,
-  "min_mcp": 2019.44,
-  "max_mcp": 6950.08,
-  "mcv_mwh": 100387.76,
-  "purchase_mwh": 122787.65,
-  "sell_mwh": 171059.92,
-  "source": "https://www.iexindia.com/market-data/real-time-market/market-snapshot",
-  "blocks": 46
- },
- "_storageLive": {
-  "storage_mw": 96.0,
-  "transnational_mw": 2002.0,
-  "as_of": "2027-01-01T10:17:15.796358+05:30",
-  "source": "MERIT India",
-  "note": "Storage is PSP + BESS combined; MERIT does not split them."
- },
- "_meritMix": {
-  "demand_mw": 244777.0,
-  "thermal_mw": 147029.0,
-  "gas_mw": 1588.0,
-  "nuclear_mw": 6496.0,
-  "hydro_mw": 5811.0,
-  "renewable_mw": 85296.0,
-  "other_mw": 4174.0,
-  "storage_mw": 96.0,
-  "transnational_mw": 2002.0,
-  "generation_total_mw": 250394.0,
-  "source": "MERIT India",
-  "as_of": "2027-01-01T10:17:15.796358+05:30"
- },
- "_installedCapacity": {
-  "thermal_mw": 250869.87,
-  "hydro_mw": 52314.66,
-  "nuclear_mw": 8780.0,
-  "res_mw": 256507.17,
-  "total_mw": 568471.69,
-  "as_of": "30-Dec-2026",
-  "source": "NPP / CEA"
- },
- "_sources": {
-  "captured_at_ist": "2027-01-01T10:17:15.796358+05:30",
-  "fields": [
-   {
-    "field": "National demand & generation mix",
-    "source": "NPP real-time chart API (behind CEA home page)",
-    "url": "https://npp.gov.in/dashBoard/demandmet1chartdata?date=2027-01-01",
-    "status": "ok",
-    "tried": [],
-    "as_of": "10:09 IST"
-   },
-   {
-    "field": "All-India price & shortage",
-    "source": "Vidyut PRAVAH, Ministry of Power",
-    "url": "https://vidyutpravah.in/",
-    "status": "ok",
-    "tried": [],
-    "as_of": "10:00 - 10:15 dated 01 JAN 2027"
-   },
-   {
-    "field": "State-wise demand & shortage",
-    "source": "Vidyut PRAVAH, Ministry of Power",
-    "url": "https://vidyutpravah.in/state-data/<state>",
-    "status": "ok (27 states), 5 unavailable",
-    "tried": []
-   },
-   {
-    "field": "Storage dispatch & trans-national exchange",
-    "source": "MERIT India",
-    "url": "https://meritindia.in/Dashboard/BindAllIndiaMap",
-    "status": "ok",
-    "tried": []
-   },
-   {
-    "field": "Installed capacity (RES / hydro / thermal / nuclear)",
-    "source": "NPP landing counters (CEA)",
-    "url": "https://npp.gov.in/",
-    "status": "ok",
-    "tried": [],
-    "as_of": "30-Dec-2026"
-   },
-   {
-    "field": "DAM MCP / MCV / 96 blocks",
-    "source": "Indian Energy Exchange (IEX)",
-    "url": "https://www.iexindia.com/market-data/day-ahead-market/market-snapshot",
-    "status": "ok (96 blocks)",
-    "tried": [],
-    "as_of": "Delivery day 01-01-2027"
-   },
-   {
-    "field": "RTM MCP / volume / blocks",
-    "source": "Indian Energy Exchange (IEX)",
-    "url": "https://www.iexindia.com/market-data/real-time-market/market-snapshot",
-    "status": "ok (46 blocks)",
-    "tried": [],
-    "as_of": "Delivery day 01-01-2027"
-   },
-   {
-    "field": "Grid frequency",
-    "source": "Grid-India / NLDC Daily PSP report",
-    "url": "https://webapi.grid-india.in/api/v1/file (DAILY_PSP_REPORT)",
-    "as_of": "2026-12-29 - published the morning after, so about a day behind live",
-    "status": "ok (96 blocks; latest 49.97 Hz at 23:45)",
-    "tried": [
-     "grid-india.in (real-time): no live feed",
-     "report.grid-india.in: no live feed",
-     "nldc.in: no live feed",
-     "wrldc.in: no live feed",
-     "meritindia.in: no live feed"
-    ]
-   }
-  ]
- },
+ "_fallbackRanAt": "2027-01-01T13:10:29.847490",
  "_history": {
   "daily": [
-   {
-    "date": "2025-11-26",
-    "demand_peak_mw": 210909.0,
-    "demand_min_mw": 141002.0,
-    "demand_avg_mw": 177264.6,
-    "demand_energy_mu": 4262.063,
-    "demand_peak_at": "10:13",
-    "samples": 457,
-    "gen_thermal_mw": 134698.4,
-    "gen_gas_mw": 2439.4,
-    "gen_hydro_mw": 12113.2,
-    "gen_wind_mw": 8138.5,
-    "gen_solar_mw": 17175.9,
-    "gen_nuclear_mw": 4816.3,
-    "gen_thermal_mu": 3232.909,
-    "gen_gas_mu": 58.723,
-    "gen_hydro_mu": 292.583,
-    "gen_wind_mu": 192.811,
-    "gen_solar_mu": 421.317,
-    "gen_nuclear_mu": 115.253,
-    "gen_total_avg_mw": 179381.7,
-    "gen_total_energy_mu": 4313.596,
-    "re_share_pct": 21.02,
-    "iex_avg_mcp": null,
-    "iex_min_mcp": null,
-    "iex_max_mcp": null,
-    "iex_cleared_mwh": null,
-    "source": "NPP chart API",
-    "fetched_at": "2026-09-06T22:59:08.074618+05:30",
-    "coverage_h": 24.04
-   },
    {
     "date": "2025-11-27",
     "demand_peak_mw": 211663.0,
@@ -21039,31 +17625,62 @@
     "source": null,
     "fetched_at": null,
     "coverage_h": null
+   },
+   {
+    "date": "2027-01-01",
+    "demand_peak_mw": null,
+    "demand_min_mw": null,
+    "demand_avg_mw": null,
+    "demand_energy_mu": null,
+    "demand_peak_at": null,
+    "samples": null,
+    "gen_thermal_mw": null,
+    "gen_gas_mw": null,
+    "gen_hydro_mw": null,
+    "gen_wind_mw": null,
+    "gen_solar_mw": null,
+    "gen_nuclear_mw": null,
+    "gen_thermal_mu": null,
+    "gen_gas_mu": null,
+    "gen_hydro_mu": null,
+    "gen_wind_mu": null,
+    "gen_solar_mu": null,
+    "gen_nuclear_mu": null,
+    "gen_total_avg_mw": null,
+    "gen_total_energy_mu": null,
+    "re_share_pct": null,
+    "iex_avg_mcp": 4564.82,
+    "iex_min_mcp": 2102.52,
+    "iex_max_mcp": 10000.0,
+    "iex_cleared_mwh": 184245.57,
+    "source": null,
+    "fetched_at": null,
+    "coverage_h": null
    }
   ],
   "weekly": [
    {
     "period": "2025-W48",
-    "from": "2025-11-26",
+    "from": "2025-11-27",
     "to": "2025-11-30",
-    "days_with_data": 5,
-    "days_complete": 5,
-    "energy_days": 5,
+    "days_with_data": 4,
+    "days_complete": 4,
+    "energy_days": 4,
     "demand_peak_mw": 215511.0,
     "demand_peak_date": "2025-11-28",
     "demand_peak_at": "10:27",
     "demand_min_mw": 139060.0,
-    "demand_energy_mu": 21234.054,
-    "gen_total_energy_mu": 21449.295,
-    "gen_thermal_mu": 16335.483,
-    "gen_gas_mu": 267.003,
-    "gen_hydro_mu": 1401.968,
-    "gen_wind_mu": 923.054,
-    "gen_solar_mu": 1944.033,
-    "gen_nuclear_mu": 577.754,
-    "demand_avg_mw": 177421.0,
+    "demand_energy_mu": 16971.991,
+    "gen_total_energy_mu": 17135.699,
+    "gen_thermal_mu": 13102.574,
+    "gen_gas_mu": 208.28,
+    "gen_hydro_mu": 1109.385,
+    "gen_wind_mu": 730.243,
+    "gen_solar_mu": 1522.716,
+    "gen_nuclear_mu": 462.501,
+    "demand_avg_mw": 177460.1,
     "iex_avg_mcp": null,
-    "re_share_pct": 19.9
+    "re_share_pct": 19.62
    },
    {
     "period": "2025-W49",
@@ -22348,8 +18965,8 @@
    {
     "period": "2026-W53",
     "from": "2026-12-28",
-    "to": "2026-12-31",
-    "days_with_data": 4,
+    "to": "2027-01-01",
+    "days_with_data": 5,
     "days_complete": 3,
     "energy_days": 3,
     "demand_peak_mw": 269547.0,
@@ -22365,33 +18982,33 @@
     "gen_solar_mu": 1756.015,
     "gen_nuclear_mu": 458.243,
     "demand_avg_mw": 203149.8,
-    "iex_avg_mcp": 4945.75,
+    "iex_avg_mcp": 4869.56,
     "re_share_pct": 23.78
    }
   ],
   "monthly": [
    {
     "period": "2025-11",
-    "from": "2025-11-26",
+    "from": "2025-11-27",
     "to": "2025-11-30",
-    "days_with_data": 5,
-    "days_complete": 5,
-    "energy_days": 5,
+    "days_with_data": 4,
+    "days_complete": 4,
+    "energy_days": 4,
     "demand_peak_mw": 215511.0,
     "demand_peak_date": "2025-11-28",
     "demand_peak_at": "10:27",
     "demand_min_mw": 139060.0,
-    "demand_energy_mu": 21234.054,
-    "gen_total_energy_mu": 21449.295,
-    "gen_thermal_mu": 16335.483,
-    "gen_gas_mu": 267.003,
-    "gen_hydro_mu": 1401.968,
-    "gen_wind_mu": 923.054,
-    "gen_solar_mu": 1944.033,
-    "gen_nuclear_mu": 577.754,
-    "demand_avg_mw": 177421.0,
+    "demand_energy_mu": 16971.991,
+    "gen_total_energy_mu": 17135.699,
+    "gen_thermal_mu": 13102.574,
+    "gen_gas_mu": 208.28,
+    "gen_hydro_mu": 1109.385,
+    "gen_wind_mu": 730.243,
+    "gen_solar_mu": 1522.716,
+    "gen_nuclear_mu": 462.501,
+    "demand_avg_mw": 177460.1,
     "iex_avg_mcp": null,
-    "re_share_pct": 19.9
+    "re_share_pct": 19.62
    },
    {
     "period": "2025-12",
@@ -22691,37 +19308,48 @@
     "demand_avg_mw": 201928.6,
     "iex_avg_mcp": 5705.79,
     "re_share_pct": 20.72
+   },
+   {
+    "period": "2027-01",
+    "from": "2027-01-01",
+    "to": "2027-01-01",
+    "days_with_data": 1,
+    "days_complete": 0,
+    "energy_days": 0,
+    "demand_avg_mw": null,
+    "iex_avg_mcp": 4564.82,
+    "re_share_pct": null
    }
   ],
   "yearly": [
    {
     "period": "FY2025-26",
-    "from": "2025-11-26",
+    "from": "2025-11-27",
     "to": "2026-03-31",
-    "days_with_data": 110,
-    "days_complete": 92,
-    "energy_days": 92,
+    "days_with_data": 109,
+    "days_complete": 91,
+    "energy_days": 91,
     "demand_peak_mw": 245433.0,
     "demand_peak_date": "2026-01-09",
     "demand_peak_at": "09:59",
     "demand_min_mw": 134406.0,
-    "demand_energy_mu": 429150.301,
-    "gen_total_energy_mu": 432042.293,
-    "gen_thermal_mu": 325897.131,
-    "gen_gas_mu": 4951.198,
-    "gen_hydro_mu": 26266.875,
-    "gen_wind_mu": 13884.113,
-    "gen_solar_mu": 48115.064,
-    "gen_nuclear_mu": 12927.912,
-    "demand_avg_mw": 195058.0,
+    "demand_energy_mu": 424888.238,
+    "gen_total_energy_mu": 427728.697,
+    "gen_thermal_mu": 322664.222,
+    "gen_gas_mu": 4892.475,
+    "gen_hydro_mu": 25974.292,
+    "gen_wind_mu": 13691.302,
+    "gen_solar_mu": 47693.747,
+    "gen_nuclear_mu": 12812.659,
+    "demand_avg_mw": 195253.6,
     "iex_avg_mcp": null,
-    "re_share_pct": 20.43
+    "re_share_pct": 20.42
    },
    {
     "period": "FY2026-27",
     "from": "2026-04-01",
-    "to": "2026-12-31",
-    "days_with_data": 275,
+    "to": "2027-01-01",
+    "days_with_data": 276,
     "days_complete": 265,
     "energy_days": 265,
     "demand_peak_mw": 304054.0,
@@ -22737,13 +19365,13 @@
     "gen_solar_mu": 158537.949,
     "gen_nuclear_mu": 42688.644,
     "demand_avg_mw": 218203.5,
-    "iex_avg_mcp": 6132.82,
+    "iex_avg_mcp": 6110.74,
     "re_share_pct": 25.9
    }
   ],
   "coverage": {
    "days_stored": 385,
-   "days_complete": 357,
+   "days_complete": 356,
    "days_short": [
     "2025-12-05",
     "2025-12-10",
@@ -22772,11 +19400,12 @@
     "2026-08-04",
     "2026-08-05",
     "2026-08-07",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "min_coverage_h": 23.0,
-   "first": "2025-11-26",
-   "last": "2026-12-31",
+   "first": "2025-11-27",
+   "last": "2027-01-01",
    "gaps": [
     "2025-10-09",
     "2025-10-10",
@@ -22804,7 +19433,8 @@
     "2026-07-28",
     "2026-08-04",
     "2026-08-05",
-    "2026-08-07"
+    "2026-08-07",
+    "2026-12-31"
    ],
    "note": "Gaps are days the source itself has no data for; they are excluded from every total, never zero-filled. A day needs 23h of demand curve to count towards an energy or average figure - short days still contribute their peak, which can only be a lower bound."
   }
@@ -28657,7 +25287,8 @@
    "first": "2025-08-03",
    "last": "2026-12-30",
    "gaps": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ]
   },
   "note": "CEA Daily Generation Report. Gross generation from stations above 25 MW; EXCLUDES RES. THERMAL bundles coal, lignite and gas, so these figures are not comparable with the NPP chart API's separate GAS series."
